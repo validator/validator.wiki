@@ -1,4 +1,4 @@
-To use [Validator.nu as a Web service](Web Service Interface "wikilink")
+To use [the checker as a Web service](Web service interface "wikilink")
 by form-based file upload:
 
 -   the client issues an HTTP request either to `https://validator.nu/`
@@ -7,7 +7,7 @@ by form-based file upload:
 -   the request uses the POST method with an `multipart/form-data`
     entity body
 
--   [common parameters](Common Input Parameters "wikilink") are encoded
+-   [common parameters](Common input parameters "wikilink") are encoded
     as form fields
 
 -   the document to check is included as the value of a file upload
@@ -26,5 +26,4 @@ The parameter field values must decode as UTF-8.
 See also
 --------
 
--   [Web Service Interface](Web Service Interface "wikilink")
-
+-   [Web service interface](Web service interface "wikilink")

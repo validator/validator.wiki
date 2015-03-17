@@ -1,10 +1,10 @@
 This document describes the entire request/response transaction through
-Validator.nu.
+the checker.
 
 The Servlet
 -----------
 
-The [servlet](Servlet Overview "wikilink") has entry points for `GET`,
+The [servlet](Servlet overview "wikilink") has entry points for `GET`,
 `POST`, `OPTIONS` and `TRACE`. The super class implements HEAD by
 calling the `GET` entry point.
 

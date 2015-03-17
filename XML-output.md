@@ -1,10 +1,10 @@
 Goal
 ----
 
-The native XML output format for Validator.nu for integration into
+The native XML output format for the checker for integration into
 content management systems, etc. This format should be able to expose
-everything there is to expose in Validator.nu results. (Other XML
-formats may not fit Validator.nu exactly.)
+everything there is to expose in the checker results. (Other XML
+formats may not fit the checker exactly.)
 
 Note: The format has been designed to support streaming generation and
 consumption.

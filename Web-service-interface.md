@@ -1,4 +1,4 @@
-Validator.nu can be called as a Web service. Input and output modes can
+The checker can be called as a Web service. Input and output modes can
 be chosen completely orthogonally. Responses and requests can be
 optionally compressed (independently of each other).
 
@@ -30,7 +30,7 @@ the HTTP entity body.
 Output Modes
 ------------
 
-When using Validator.nu as a Web service back end, the
+When using the checker as a Web service back end, the
 [XML](XML Output "wikilink") and [JSON](JSON Output "wikilink") output
 formats are recommended for forward compatibility. The available JSON
 tooling probably makes consuming JSON easier. The XML format contains
@@ -63,22 +63,22 @@ cannot represent some input strings faithfully.
 Compression
 -----------
 
-Validator.nu supports compression in order to save bandwidth.
+The checker supports compression in order to save bandwidth.
 
 ### Request Compression
 
-Validator.nu supports HTTP request compression. To use it, compress the
+The checker supports HTTP request compression. To use it, compress the
 request entity body using gzip and specify `Content-Encoding: gzip` as a
 *request* header.
 
 ### Response Compression
 
-Validator.nu supports HTTP response compression. Please use it. Response
+The checker supports HTTP response compression. Please use it. Response
 compression is orthogonal to the input methods and output formats.
 
 The standard HTTP gzip mechanism is used. To indicated that you prepared
 to handle gzipped responses, include the `Accept-Encoding: gzip` request
-header. When the header is present, Validator.nu will gzip compress the
+header. When the header is present, the checker will gzip compress the
 response. You should also be prepared to receive an uncompressed,
 though, since in the future it may make sense to turn off compression
 under heavy CPU load.

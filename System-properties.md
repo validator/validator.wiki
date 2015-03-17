@@ -1,4 +1,4 @@
-Validator.nu reads these Java system properties (set with the `-D` JVM
+The checker reads these Java system properties (set with the `-D` JVM
 command line switch).
 
 `nu.validator.servlet.log4j-properties`

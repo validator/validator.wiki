@@ -1,5 +1,5 @@
 ## The `Main` Class
-Validator.nu has its own `main()` method in a class called
+The checker has its own `main()` method in a class called
 `nu.validator.servlet.Main`. This makes makes debugging and isolated
 deployment an order of magnitude easier than doing XML situps to make
 application server load the right bits.
@@ -21,7 +21,7 @@ initializing log4j. The [filter](#the-filters "wikilink") chain is
 optional (but without it some non-core features do not work; see below).
 
 ## The Servlet
-Validator.nu is encapsulated in one servlet:
+The checker is encapsulated in one servlet:
 `nu.validator.servlet.VerifierServlet`. This servlet handles the generic
 facet, the HTML5 facet and the parsetree facet and does URI dispatching
 and decides which controller class to instantiate.
@@ -68,13 +68,13 @@ the entity body.
 
 #### `VerifierServletTransaction`
 
-The bulk of the Validator.nu UI controller and random glue that holds it
+The bulk of the checker UI controller and random glue that holds it
 all together is in `nu.validator.servlet.VerifierServletTransaction`.
-This is probably the ugliest class in Validator.nu; UI-related code
+This is probably the ugliest class in the checker; UI-related code
 tends to be uglier than back end code and the class has grown
 organically over time.
 
-Most of the initialization of Validator.nu is performed in the static
+Most of the initialization of the checker is performed in the static
 initializer of this class. The default `Main` triggers early
 initialization by instantiating this class once before starting the HTTP
 server.
@@ -82,7 +82,7 @@ server.
 #### `Html5ConformanceCheckerTransaction`
 This is a subclass of `VerifierServletTransaction` that tweaks the
 overall behavior just enough to implement the HTML5 facet of
-Validator.nu.
+the checker.
 
 #### `ParseTreePrinter`
 This is the controller for parsetree.validator.nu.

@@ -1,4 +1,4 @@
-Validator.nu makes extensive use of SAX pipelines. When a document is
+The checker makes extensive use of SAX pipelines. When a document is
 being validated, the main processing loop is in the parser that pulls
 data from the `InputStream` and pushes out parse events.
 

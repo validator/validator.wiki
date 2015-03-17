@@ -1,4 +1,4 @@
-The HTML and XHTML outputs of Validator.nu are produced using SAX
+The HTML and XHTML outputs of the checker are produced using SAX
 serializers. When variable content is pushed to the serializers, SAX
 events are emitted from hand-written Java code. However, for static
 boilerplate parts, generated code is used.
@@ -16,7 +16,7 @@ The Generator Tool
 
 The generated code is produced from XML file using
 [SaxCompiler](https://hsivonen.fi/saxcompiler/), which was written to
-aid the development of Validator.nu.
+aid the development of the checker.
 
 SaxCompiler turns an XML document into a Java class with a re-entrant
 static method for replaying the SAX events of the XML document. The
