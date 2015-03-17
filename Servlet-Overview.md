@@ -1,6 +1,4 @@
-The `Main` Class
-----------------
-
+## The `Main` Class
 Validator.nu has its own `main()` method in a class called
 `nu.validator.servlet.Main`. This makes makes debugging and isolated
 deployment an order of magnitude easier than doing XML situps to make
@@ -22,9 +20,7 @@ mandatory step you need to take care of before the servlet loads is
 initializing log4j. The [filter](#The_Filters "wikilink") chain is
 optional (but without it some non-core features do not work; see below).
 
-The Servlet
------------
-
+## The Servlet
 Validator.nu is encapsulated in one servlet:
 `nu.validator.servlet.VerifierServlet`. This servlet handles the generic
 facet, the HTML5 facet and the parsetree facet and does URI dispatching
@@ -34,9 +30,7 @@ Servlets are by default required to be re-entrant, so for programming
 convenience the servlet instantiates controller object whose lifetime is
 limited to one HTTP request.
 
-The Filters
------------
-
+## The Filters
 Some non-core features are implemented as servlet filters. These
 features are inbound and outbound gzip compression, support for HTML
 form-based file uploads and textarea-based input and limiting the input
@@ -70,8 +64,7 @@ Implements support for HTML form-based file upload and textarea input by
 exposing these to the servet as if the document were POSTed straight as
 the entity body.
 
-The Controllers
----------------
+## The Controllers
 
 ### `VerifierServletTransaction`
 
@@ -87,12 +80,9 @@ initialization by instantiating this class once before starting the HTTP
 server.
 
 ### `Html5ConformanceCheckerTransaction`
-
 This is a subclass of `VerifierServletTransaction` that tweaks the
 overall behavior just enough to implement the HTML5 facet of
 Validator.nu.
 
 ### `ParseTreePrinter`
-
 This is the controller for parsetree.validator.nu.
-
