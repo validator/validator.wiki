@@ -40,11 +40,11 @@ POST decoding.
 The filter from outer (closer to container) to inner (closer to the
 servlet) are:
 
-### `org.mortbay.servlet.GzipFilter`
+#### `org.mortbay.servlet.GzipFilter`
 
 Implements response compression.
 
-### `nu.validator.servletfilter.InboundSizeLimitFilter`
+#### `nu.validator.servletfilter.InboundSizeLimitFilter`
 
 This filter throws a `nu.validator.io.StreamBoundException` if the
 request entity body is too large. This filter throttles the input for
@@ -54,11 +54,11 @@ in use and the servlet container makes sure that POSTed content is
 really limited by `Content-Length` if present, this one isn’t needed,
 either.
 
-### `nu.validator.servletfilter.InboundGzipFilter`
+#### `nu.validator.servletfilter.InboundGzipFilter`
 
 Implements request decompression.
 
-### `nu.validator.servlet.MultipartFormDataFilter`
+#### `nu.validator.servlet.MultipartFormDataFilter`
 
 Implements support for HTML form-based file upload and textarea input by
 exposing these to the servet as if the document were POSTed straight as
@@ -66,7 +66,7 @@ the entity body.
 
 ## The Controllers
 
-### `VerifierServletTransaction`
+#### `VerifierServletTransaction`
 
 The bulk of the Validator.nu UI controller and random glue that holds it
 all together is in `nu.validator.servlet.VerifierServletTransaction`.
@@ -79,10 +79,10 @@ initializer of this class. The default `Main` triggers early
 initialization by instantiating this class once before starting the HTTP
 server.
 
-### `Html5ConformanceCheckerTransaction`
+#### `Html5ConformanceCheckerTransaction`
 This is a subclass of `VerifierServletTransaction` that tweaks the
 overall behavior just enough to implement the HTML5 facet of
 Validator.nu.
 
-### `ParseTreePrinter`
+#### `ParseTreePrinter`
 This is the controller for parsetree.validator.nu.
