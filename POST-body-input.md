@@ -5,7 +5,7 @@ or `https://validator.nu/` or `https://html5.validator.nu/` using the POST
 method. The document to check is included as the entity body of the
 request. The `Content-Type` request header must be used to communicate
 the MIME type of the entity body.
-[Commonparameters](Common input parameters "wikilink") are encoded as query
+[Common parameters](Common input parameters "wikilink") are encoded as query
 string parameters.
 
 Only `&` is supported as a query parameter separator. `;` is not
