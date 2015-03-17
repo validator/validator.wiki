@@ -1,4 +1,4 @@
-The Nu HTML Checker can be deployed to Heroku like this:
+The checker can be deployed to Heroku like this:
 
 1.- Install the [heroku-deploy plugin](https://github.com/heroku/heroku-deploy), which allows to deploy WAR files to Heroku:
 
@@ -12,7 +12,7 @@ heroku plugins:install https://github.com/heroku/heroku-deploy
 heroku create my-vnu-instance
 ```
 
-3.- Download the [latest WAR release of the Nu HTML Checker](https://github.com/validator/validator/releases).
+3.- Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
 
 4.- Deploy it to Heroku:
 
@@ -20,7 +20,7 @@ heroku create my-vnu-instance
 heroku deploy:war --war vnu.war --app my-vnu-instance
 ```
 
-5.- Done! Your Nu HTML Checker instance is ready, open it in your browser:
+5.- Done! Your checker instance is ready, open it in your browser:
 
 ```bash
 heroku open --app my-vnu-instance
