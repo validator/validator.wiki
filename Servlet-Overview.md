@@ -11,13 +11,13 @@ The `main()` method does the following thing:
     initializer early.
 3.  Instantiates Jetty.
 4.  Sets up an HTTP or AJP13 connector.
-5.  Builds a servlet [filter](#The_Filters "wikilink") chain.
+5.  Builds a servlet [filter](#the_filters "wikilink") chain.
 6.  Adds the servlet to the server.
 7.  Starts the server.
 
 If you want to run the servlet in a larger application server, the only
 mandatory step you need to take care of before the servlet loads is
-initializing log4j. The [filter](#The_Filters "wikilink") chain is
+initializing log4j. The [filter](#the_filters "wikilink") chain is
 optional (but without it some non-core features do not work; see below).
 
 ## The Servlet
