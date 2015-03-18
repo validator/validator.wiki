@@ -3,21 +3,18 @@ This page describes the checker’s GNU output format.
 This format is an adaptation of the standard
 [GNU error format](https://www.gnu.org/prep/standards/standards.html#Errors).
 
-Media Type
-----------
+## Media Type
 
 This format has semantics beyond the semantics of `text/plain`. However,
 for compatibility and given the lack of a specific media type, this
 format uses the media type `text/plain; charset=utf-8`.
 
-Character Encoding
-------------------
+## Character Encoding
 
 This format is defined in terms of Unicode characters. For transport as
 bytes, the Unicode characters are encoded as UTF-8.
 
-General Format
---------------
+## General Format
 
 The format consists of messages represented as text lines.
 
@@ -29,16 +26,14 @@ U+0020 SPACE, message and U+000A LINE FEED.
 When there are no lines, there are characters—not even a single U+000A
 LINE FEED.
 
-URI of the File
----------------
+## URI of the File
 
 The URI of the file is its IRI converted to the URI form with U+0022
 QUOTATION MARK before and after or nothing (not even quotes) if the IRI
 of the document is not available. (Literal U+0022 QUOTATION MARK never
 appears in the URI. `%22` may appear instead.)
 
-Position Descriptor
--------------------
+## Position Descriptor
 
 The position descriptor indicates the source position that the message
 pertains to in terms of lines and columns. The first line is line number
@@ -60,8 +55,7 @@ Start and end are inclusive. The numbers consist of one or more
 characters in the range from U+0030 DIGIT ZERO to U+0039 DIGIT NINE
 interpreted as a decimal number.
 
-Type Descriptor
----------------
+## Type Descriptor
 
 The type descriptor consists of a supertype descriptor optionally
 followed by U+0020 SPACE and a subtype descriptor.
@@ -102,16 +96,14 @@ a message). In the absence of the subtype descriptor key, a
 `non-document-error` message means a problem external to the document in
 general.
 
-Message
--------
+## Message
 
 The message is a human-readable string that does not contain U+000A LINE
 FEED or U+000D CARRIAGE RETURN. It may be the empty string. ([ASCII
 quotes can be
 requested](Common Input Parameters#asciiquotes "wikilink").)
 
-Processing Model
-----------------
+## Processing Model
 
 Clients that consume the message format are referred to as processors.
 
@@ -141,8 +133,4 @@ Note that `info` messages can be suppressed with by setting the input
 parameter [`level`](Common Input Parameters#level "wikilink") to `error`
 in which case success is equivalent to this format containing no lines.
 
-See also
---------
-
--   [Web Service Interface](Web Service Interface "wikilink")
-
+See also: [Web Service Interface](Web Service Interface "wikilink")

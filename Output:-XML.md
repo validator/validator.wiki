@@ -1,6 +1,7 @@
 This page describes the checker’s XML output format.
 
 ## Goal
+
 The native XML output format for the checker for integration into
 content management systems, etc. This format should be able to expose
 everything there is to expose in the checker results. (Other XML
@@ -10,9 +11,11 @@ Note: The format has been designed to support streaming generation and
 consumption.
 
 ## Media Type
+
 The Internet media type for this format is `application/xml`.
 
 ## Namespaces
+
 The elements in this XML vocabulary are in the namespace
 “`http://n.validator.nu/messages/`”. This vocabulary reuses elements
 from the “`http://www.w3.org/1999/xhtml`” namespace for human-readable
@@ -30,6 +33,7 @@ attribute values defined for this XML vocabulary must not have preceding
 or trailing white space.
 
 ## Structure and Semantics
+
 The format consists of an XML 1.0 document that has the element
 `messages` as the root element.
 
@@ -208,8 +212,7 @@ of <var>ns</var>.
     zcorpan. [hsivonen](User:Hsivonen "wikilink") 14:59, 11 September
     2007 (UTC)
 
-Processing Model
-----------------
+## Processing Model
 
 Clients that consume the message format are referred to as processors.
 They must use a conforming XML 1.0 processor to parse the format.
@@ -248,8 +251,7 @@ indeterminate.
     failure.
 3.  Else the outcome is success.
 
-Prior Art
----------
+## Prior Art
 
 The W3C has defined three XML output formats for the W3C Validator: [the
 SOAP format](http://validator.w3.org/docs/api.html), [the Unicorn
@@ -280,8 +282,4 @@ benefits](http://en.wikipedia.org/wiki/Network_effect) to be reaped from
 plugging into an existing network of client software. It seems to me
 that there isn’t a significant network of existing client software.
 
-See also
---------
-
--   [Web Service Interface](Web Service Interface "wikilink")
-
+See also: [Web Service Interface](Web Service Interface "wikilink")

@@ -4,15 +4,13 @@ Italicized words, such as *object*, refer to JSON data types. “The
 `"foo"` *datatype*” refers to an object of type *datatype* that is the
 value associated with the key `"foo"` in the parent *object*.
 
-Media Type
-----------
+## Media Type
 
 The Internet media type for this format is `application/json`. (Unless
 the callback extension is used, in which case the media type is
 `application/javascript`.)
 
-Root Object
------------
+## Root Object
 
 The root object is a JSON *object*. It has one mandatory key,
 `"messages"`, and three optional keys, `"url"`, `"source"` and
@@ -175,8 +173,7 @@ of the input.
 
 What to put here? [SDF](https://simon.html5.org/specs/sdf)?
 
-Example
--------
+## Example
 
     <nowiki>{
         "url": "http://example.org/",
@@ -211,8 +208,7 @@ Example
         }
     }</nowiki>
 
-Processing Model
-----------------
+## Processing Model
 
 Clients that consume the message format are referred to as processors.
 They must use a parser conforming to [RFC
@@ -245,14 +241,9 @@ indeterminate.
     failure.
 3.  Else the outcome is success.
 
-Callback
---------
+## Callback
 
 The format described here may [optionally be wrapped in a JavaScript
 function call](Common Input Parameters#callback "wikilink").
 
-See also
---------
-
--   [Web Service Interface](Web Service Interface "wikilink")
-
+See also: [Web Service Interface](Web Service Interface "wikilink")
