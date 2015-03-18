@@ -1,4 +1,4 @@
-This format is an adaptation of the [GNU error
+This checker output format is an adaptation of the [GNU error
 format](https://www.gnu.org/prep/standards/standards.html#Errors).
 
 Media Type
