@@ -1,28 +1,24 @@
 The checker can be deployed to Heroku like this:
 
-1.- Install the [heroku-deploy plugin](https://github.com/heroku/heroku-deploy), which allows to deploy WAR files to Heroku:
+1. Install the [heroku-deploy plugin](https://github.com/heroku/heroku-deploy), which allows to deploy WAR files to Heroku:
 
-```bash
+  ```bash
 heroku plugins:install https://github.com/heroku/heroku-deploy
-```
+  ```
+2. Create a new Heroku instance like this:
 
-2.- Create a new Heroku instance like this:
-
-```bash
+  ```bash
 heroku create my-vnu-instance
 ```
+3. Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
+4. Deploy it to Heroku:
 
-3.- Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
-
-4.- Deploy it to Heroku:
-
-```bash
+  ```bash
 heroku deploy:war --war vnu.war --app my-vnu-instance
 ```
+5. Done! Your checker instance is ready, open it in your browser:
 
-5.- Done! Your checker instance is ready, open it in your browser:
-
-```bash
+  ```bash
 heroku open --app my-vnu-instance
 ```
 
@@ -34,12 +30,12 @@ heroku open --app my-vnu-instance
 
 * If your Heroku instance ever crashes, you can restart it like that:
 
-```bash
+  ```bash
 heroku restart --app my-vnu-instance
 ```
 
 * You can also check the server logs with:
 
-```bash
+  ```bash
 heroku logs --tail --app my-vnu-instance
 ```
