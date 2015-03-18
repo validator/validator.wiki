@@ -69,7 +69,7 @@ Note: HTML parser configuration is based on doctype. XML parser does not load ex
 Note: The HTML4 modes of the HTML parser both emit additional errors for some HTML4 conformance requirements that are not HTML5 errors. The `html4` mode insists on a HTML 4.01 Strict doctype, while
 the `html4tr` mode insists on HTML 4.01 Transitional doctype
 
-## Format-Specific Parameters
+## Format-specific parameters
 
 These parameters are specific to only some output formats.
 
