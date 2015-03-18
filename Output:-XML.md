@@ -1,6 +1,6 @@
-Goal
-----
+This page describes the checker’s XML output format.
 
+## Goal
 The native XML output format for the checker for integration into
 content management systems, etc. This format should be able to expose
 everything there is to expose in the checker results. (Other XML
@@ -9,14 +9,10 @@ formats may not fit the checker exactly.)
 Note: The format has been designed to support streaming generation and
 consumption.
 
-Media Type
-----------
-
+## Media Type
 The Internet media type for this format is `application/xml`.
 
-Namespaces
-----------
-
+## Namespaces
 The elements in this XML vocabulary are in the namespace
 “`http://n.validator.nu/messages/`”. This vocabulary reuses elements
 from the “`http://www.w3.org/1999/xhtml`” namespace for human-readable
@@ -33,9 +29,7 @@ The attributes in this XML vocabulary are not in a namespace. The
 attribute values defined for this XML vocabulary must not have preceding
 or trailing white space.
 
-Structure and Semantics
------------------------
-
+## Structure and Semantics
 The format consists of an XML 1.0 document that has the element
 `messages` as the root element.
 
