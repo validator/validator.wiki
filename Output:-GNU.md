@@ -1,5 +1,7 @@
-This checker output format is an adaptation of the [GNU error
-format](https://www.gnu.org/prep/standards/standards.html#Errors).
+This page describes the checker’s GNU output format.
+
+This format is an adaptation of the standard
+[GNU error format](https://www.gnu.org/prep/standards/standards.html#Errors).
 
 Media Type
 ----------
