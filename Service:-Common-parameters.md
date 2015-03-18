@@ -7,7 +7,7 @@ The `validator.nu` deployment of the checker has a generic facet at
 Some parameters apply only to the generic facet. All parameters listed
 here are optional.
 
-## Parameters for both the generic and HTML5 facets
+## Parameters for all facets
 
 ### `out`
 
