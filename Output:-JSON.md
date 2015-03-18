@@ -1,3 +1,5 @@
+This page describe the checker’s JSON output format.
+
 Italicized words, such as *object*, refer to JSON data types. “The
 `"foo"` *datatype*” refers to an object of type *datatype* that is the
 value associated with the key `"foo"` in the parent *object*.
