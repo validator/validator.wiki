@@ -2,37 +2,23 @@ The checker accepts the following parameters regardless of input
 method. How these parameters are communicated depends on the input
 method.
 
-The checker has a generic facet at `https://validator.nu/` and an
-(X)HTML5 facet at `https://html5.validator.nu/`. Some parameters apply
-only to the generic facet. All parameters listed here are optional.
+The `validator.nu` deployment of the checker has a generic facet at
+`https://validator.nu/` and an (X)HTML5 facet at `https://html5.validator.nu/`.
+Some parameters apply only to the generic facet. All parameters listed
+here are optional.
 
-Parameters for both the generic and HTML5 facets
-------------------------------------------------
+## Parameters for both the generic and HTML5 facets
 
 ### `out`
 
-  ---------------------------------------------------------
-  Value     Format
-            
-  --------- -----------------------------------------------
-  *none*    HTML
-            
-
-  `xhtml`   XHTML
-            
-
-  `xml`     [XML](XML Output "wikilink")
-            
-
-  `json`    [JSON](JSON Output "wikilink")
-            
-
-  `gnu`     [GNU error format](GNU Output "wikilink")
-            
-
-  `text`    Human-readable text (not for machine parsing)
-            
-  ---------------------------------------------------------
+Value     | Format
+--------- | ------
+*none*    | HTML
+`xhtml`   | XHTML
+`xml`     | [XML](XML Output "wikilink")
+`json`    | [JSON](JSON Output "wikilink")
+`gnu`     | [GNU error format](GNU Output "wikilink")
+`text`    | Human-readable text (not for machine parsing)
 
 ### `showsource`
 
@@ -53,8 +39,7 @@ the XML parser and the validation layer. The filtered elements
 participate in ID uniqueness checking. The filter doesn’t apply to HTML
 parser.
 
-Parameters for the generic facet only
--------------------------------------
+## Parameters for the generic facet only
 
 ### `schema`
 
@@ -70,34 +55,21 @@ MIME type.
 
 ### `parser`
 
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Value       Meaning
-              
-  ----------- -----------------------------------------------------------------------------------------------------------------------------------------------------
-  *none*      Choice of HTML or XML parser is based on `Content-Type`. HTML parser configuration is based on doctype. XML parser does not load external entities.
-              
+Value       | Meaning
+----------- | -------
+*none*      | Choice of HTML or XML parser is based on `Content-Type`.
+`xml`       | XML parser, will not load external entities
+`xmldtd`    | XML parser, will load external entities
+`html`      | HTML parser, configuration is based on doctype.
+`html5`     | HTML parser in the HTML5 mode.
+`html4`     | HTML parser in the HTML4 strict mode.
+`html4tr`   | HTML parser in the HTML4 transitional mode.
 
-  `xml`       XML parser, will not load external entities
-              
+Note: HTML parser configuration is based on doctype. XML parser does not load external entities.
+Note: The HTML4 modes of the HTML parser both emit additional errors for some HTML4 conformance requirements that are not HTML5 errors. The `html4` mode insists on a HTML 4.01 Strict doctype, while
+the `html4tr` mode insists on HTML 4.01 Transitional doctype
 
-  `xmldtd`    XML parser, will load external entities
-              
-
-  `html`      HTML parser, configuration is based on doctype.
-              
-
-  `html5`     HTML parser in the HTML5 mode.
-              
-
-  `html4`     HTML parser insisting on HTML 4.01 Strict doctype and emitting additional HTML 4 errors that are not HTML5 errors.
-              
-
-  `html4tr`   HTML parser insisting on HTML 4.01 Transitional doctype and emitting additional HTML 4 errors that are not HTML5 errors.
-              
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-Format-Specific Parameters
---------------------------
+## Format-Specific Parameters
 
 These parameters are specific to only some output formats.
 
@@ -115,8 +87,4 @@ JavaScript callback function to which the JSON object is given as an
 argument. This parameter only applies with `out=json`. The value must
 not be a JavaScript reserved word.
 
-See also
---------
-
--   [Web Service Interface](Web Service Interface "wikilink")
-
+See also: [Web Service Interface](Web Service Interface "wikilink")
