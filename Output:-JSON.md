@@ -243,7 +243,7 @@ indeterminate.
 
 ## Callback
 
-The format described here may [optionally be wrapped in a JavaScript
-function call](Common Input Parameters#callback "wikilink").
+The format described here may
+[[optionally be wrapped in a JavaScript function call|Service: Common parameters]].
 
-See also: [Web Service Interface](Web Service Interface "wikilink")
+See also: [[Web Service Interface|Service: HTTP interface]]
