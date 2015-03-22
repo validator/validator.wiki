@@ -13,12 +13,12 @@ the HTTP entity body.
 
 ### Implemented
 
--   Document [[URL as a GET parameter|Input: GET]]; the service
+-   Document [[URL as a GET parameter|Service: Input: GET]]; the service
     retrieves the document by URL over HTTP or HTTPS.
--   Document [[POSTed as the HTTP entity body|Input: POST body]];
+-   Document [[POSTed as the HTTP entity body|Service: Input: POST body]];
     parameters in query string as with GET.
--   Document [[POSTed as a `textarea` value|Input: textarea]].
--   Document [[POSTed as a form-based file upload|Input: form upload]].
+-   Document [[POSTed as a `textarea` value|Service: Input: textarea]].
+-   Document [[POSTed as a form-based file upload|Service: Input: form upload]].
 
 ### Not Implemented
 
