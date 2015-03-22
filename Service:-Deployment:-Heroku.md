@@ -10,13 +10,18 @@ heroku plugins:install https://github.com/heroku/heroku-deploy
   ```bash
 heroku create my-vnu-instance
 ```
-3. Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
-4. Deploy it to Heroku:
+3. Configure the instance like this to [minimize memory issues in Java applications](https://devcenter.heroku.com/articles/java-memory-issues):
+
+  ```bash
+heroku config:set JAVA_OPTS="-Xss1024k -XX:+UseCompressedOops" JAVA_TOOL_OPTIONS="-Xmx384m -Xss1024k" --app=my-vnu-instance
+```
+4. Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
+5. Deploy it to Heroku:
 
   ```bash
 heroku deploy:war --war vnu.war --app my-vnu-instance
 ```
-5. Done! Your checker instance is ready, open it in your browser:
+6. Done! Your checker instance is ready, open it in your browser:
 
   ```bash
 heroku open --app my-vnu-instance
