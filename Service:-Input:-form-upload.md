@@ -1,13 +1,14 @@
-To use [the checker as a Web service](Web service interface "wikilink")
+To use [[the checker as a Web service|Service: HTTP interface]]
 by form-based file upload:
 
--   the client issues an HTTP request either to `https://validator.nu/`
-    or `https://html5.validator.nu/`
+-   the client issues an HTTP request to an instance of the checker Web service
+    such as `https://validator.nu/` or `https://html5.validator.nu/` or
+    `http://validator.w3.org/nu/` 
 
 -   the request uses the POST method with an `multipart/form-data`
     entity body
 
--   [common parameters](Common input parameters "wikilink") are encoded
+-   [[common parameters|Service: Common parameters]] are encoded
     as form fields
 
 -   the document to check is included as the value of a file upload
@@ -23,7 +24,4 @@ well-known extension. The well-known extensions are `html`, `htm`,
 
 The parameter field values must decode as UTF-8.
 
-See also
---------
-
--   [Web service interface](Web service interface "wikilink")
+See also: [[Service: HTTP interface]]
