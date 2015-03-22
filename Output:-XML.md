@@ -282,4 +282,4 @@ benefits](http://en.wikipedia.org/wiki/Network_effect) to be reaped from
 plugging into an existing network of client software. It seems to me
 that there isn’t a significant network of existing client software.
 
-See also: [Web Service Interface](Web Service Interface "wikilink")
+See also: [[Web Service Interface|Service: HTTP interface]]
