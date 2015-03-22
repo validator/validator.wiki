@@ -43,7 +43,7 @@ cannot represent some input strings faithfully.
 -   XHTML with microformat-style `class` annotations (append
     `&out=xhtml` to URL; should not be assumed to be forward-compatibly
     stable).
--   [[XML|Output: XML]](append `&out=xml` to URL).
+-   [[XML|Output: XML]] (append `&out=xml` to URL).
 -   [[JSON|Output: JSON]] (append `&out=json` to URL).
 -   [[GNU error format|Output: GNU]] (append `&out=gnu` to URL).
 -   Human-readably plain text (append `&out=text` to URL; should not be
