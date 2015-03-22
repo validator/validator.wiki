@@ -175,7 +175,8 @@ What to put here? [SDF](https://simon.html5.org/specs/sdf)?
 
 ## Example
 
-    <nowiki>{
+```json
+    {
         "url": "http://example.org/",
         "messages": [
             {
@@ -204,9 +205,10 @@ What to put here? [SDF](https://simon.html5.org/specs/sdf)?
             "encoding": "UTF-8"
         },
         "parseTree": {
-            ...
+            "..."     : "..."
         }
-    }</nowiki>
+    }
+```
 
 ## Processing Model
 
