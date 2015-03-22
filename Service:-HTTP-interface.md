@@ -13,14 +13,12 @@ the HTTP entity body.
 
 ### Implemented
 
--   Document [URL as a GET parameter](GET Input "wikilink"); the service
+-   Document [[URL as a GET parameter|Input: GET]]; the service
     retrieves the document by URL over HTTP or HTTPS.
--   Document [POSTed as the HTTP entity
-    body](POST Body Input "wikilink"); parameters in query string as
-    with GET.
--   Document [POSTed as a `textarea` value](Textarea Input "wikilink").
--   Document [POSTed as a form-based file
-    upload](Form Upload Input "wikilink").
+-   Document [[POSTed as the HTTP entity body|Input: POST body]];
+    parameters in query string as with GET.
+-   Document [[POSTed as a `textarea` value|Input: textarea]].
+-   Document [[POSTed as a form-based file upload|Input: form upload]].
 
 ### Not Implemented
 
@@ -31,7 +29,7 @@ Output Modes
 ------------
 
 When using the checker as a Web service back end, the
-[XML](XML Output "wikilink") and [JSON](JSON Output "wikilink") output
+[[XML|Output: XML]] and [[JSON|Output: JSON]] output
 formats are recommended for forward compatibility. The available JSON
 tooling probably makes consuming JSON easier. The XML format contains
 XHTML elaborations that are not available in JSON. Both formats are
@@ -45,10 +43,9 @@ cannot represent some input strings faithfully.
 -   XHTML with microformat-style `class` annotations (append
     `&out=xhtml` to URL; should not be assumed to be forward-compatibly
     stable).
--   [XML](XML Output "wikilink") (append `&out=xml` to URL).
--   [JSON](JSON Output "wikilink") (append `&out=json` to URL).
--   [GNU error format](GNU Output "wikilink") (append `&out=gnu` to
-    URL).
+-   [[XML|Output: XML]](append `&out=xml` to URL).
+-   [[JSON|Output: JSON]] (append `&out=json` to URL).
+-   [[GNU error format|Output: GNU]] (append `&out=gnu` to URL).
 -   Human-readably plain text (append `&out=text` to URL; should not be
     assumed to be forward-compatibly stable for machine parsing—use the
     GNU format for that).
@@ -127,5 +124,3 @@ types](http://hsivonen.com/test/moz/messages-types/).
   IO                         [HTML](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html)             [XHTML](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html&out=xhtml)             [XML](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html&out=xml)             [JSON](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html&out=json)             [GNU](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html&out=gnu)             [Text](https://html5.validator.nu/?doc=http%3A%2F%2Fhsivonen.com%2Ftest%2Fmoz%2Fmessages-types%2F404.html&out=text)
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
