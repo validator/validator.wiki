@@ -13,8 +13,8 @@ the HTTP entity body.
 
 ### Implemented
 
-- [[URL as a GET parameter|Service: Input: GET]]; the service
-  retrieves the document by URL over HTTP or HTTPS.
+- [[URL as a GET parameter|Service: Input: GET]]; service
+  retrieves document by URL over HTTP or HTTPS.
 - [[POSTed as the HTTP entity body|Service: Input: POST body]];
   parameters in query string as with GET.
 - [[POSTed as a `textarea` value|Service: Input: textarea]].
