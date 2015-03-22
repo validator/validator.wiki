@@ -99,9 +99,8 @@ general.
 ## Message
 
 The message is a human-readable string that does not contain U+000A LINE
-FEED or U+000D CARRIAGE RETURN. It may be the empty string. ([ASCII
-quotes can be
-requested](Common Input Parameters#asciiquotes "wikilink").)
+FEED or U+000D CARRIAGE RETURN. It may be the empty string.
+[[ASCII quotes can be requested|Service: Common parameters]]
 
 ## Processing Model
 
@@ -130,7 +129,7 @@ indeterminate.
 3.  Else the outcome is success.
 
 Note that `info` messages can be suppressed with by setting the input
-parameter [`level`](Common Input Parameters#level "wikilink") to `error`
+parameter [[`level`|Service: Common parameters]] to `error`
 in which case success is equivalent to this format containing no lines.
 
-See also: [Web Service Interface](Web Service Interface "wikilink")
+See also: [[Web Service Interface|Service: HTTP interface]]
