@@ -11,8 +11,7 @@ the legacy of controller code evolution from an initial interactive
 HTML-only design to cover non-interactive Web service response formats
 later.
 
-The Generator Tool
-------------------
+## The Generator Tool
 
 The generated code is produced from XML file using
 [SaxCompiler](https://hsivonen.fi/saxcompiler/), which was written to
@@ -27,8 +26,7 @@ Callbacks to an object passed as an argument to the static method are
 possible and used for running code that emits the variable part of the
 result document.
 
-The Generated Emitters
-----------------------
+## The Generated Emitters
 
 ### `PageEmitter`
 
@@ -61,8 +59,7 @@ Emits the table row containing the namespace filter UI widget.
 
 Emits the execution time statistics paragraph.
 
-Callbacks
----------
+## Callbacks
 
 In general, all package-private methods on the controller classes
 (`VerifierServletTransaction` and `Html5ConformanceCheckerTransaction`)

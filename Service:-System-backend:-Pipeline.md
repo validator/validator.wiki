@@ -9,8 +9,7 @@ a SAX `ErrorHandler`. In the cases of the HTML, XHTML and XML output
 formats, the `ErrorHandler` implementation in turn pushes out SAX events
 corresponding to the generated result document.
 
-Parser Pipeline
----------------
+## Parser Pipeline
 
 ### HTML Pipeline
 
@@ -33,8 +32,7 @@ Parser Pipeline
     autodetect)
 7.  Validators
 
-Validator Chain
----------------
+## Validator Chain
 
 All (schema-based and non-schema-based) validators have to implement
 `com.thaiopensource.validate.Validator`. Non-schema-based checkers
@@ -45,8 +43,7 @@ interface.
 When more than one schema is specified, the corresponding validators are
 chained using `com.thaiopensource.relaxng.impl.CombineValidator`.
 
-Output Pipeline
----------------
+## Output Pipeline
 
 1.  `nu.validator.messages.MessageEmitterAdapter` (implements
     `ErrorHandler`)
@@ -83,4 +80,3 @@ Output Pipeline
 1.  `nu.validator.messages.TextMessageEmitter` (extends
     `MessageEmitter`)
 2.  `java.io.OutputStream`
-

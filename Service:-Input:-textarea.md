@@ -1,9 +1,9 @@
-To use [the checker as a Web service](Web service interface "wikilink")
+To use [[the checker as a Web service|Service: HTTP interface]]
 by POSTing a text field, the client issues an HTTP request either to
 `https://validator.nu/` or `https://html5.validator.nu/` using the POST
 method with an `multipart/form-data` entity body.
-(`application/x-www-form-urlencoded` is *not* supported.) [Common
-parameters](Common input parameters "wikilink") are encoded as form
+(`application/x-www-form-urlencoded` is *not* supported.)
+[[Common parameters|Service: Common parameters]] are encoded as form
 fields. The document to check is included as the value of a form field
 called `content`. The `content` field must be the last field in the
 submission.
@@ -15,7 +15,4 @@ on the `parser` value and clamping the `charset` MIME type parameter to
 
 All field values including the document source must decode as UTF-8.
 
-See also
---------
-
--   [Web service interface](Web service interface "wikilink")
+See also: [[Web service interface|Service: HTTP interface]]

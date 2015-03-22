@@ -1,10 +1,9 @@
 This document describes the entire request/response transaction through
 the checker.
 
-The Servlet
------------
+## The Servlet
 
-The [servlet](Servlet overview "wikilink") has entry points for `GET`,
+The [[servlet|Service: System backend: Servlet]] has entry points for `GET`,
 `POST`, `OPTIONS` and `TRACE`. The super class implements HEAD by
 calling the `GET` entry point.
 
@@ -21,8 +20,7 @@ class is instantiated for the appropriate facet and its `service()`
 method called for `GET` and `POST` or an in-servlet response without a
 controller is constructed for `OPTIONS`.
 
-The Controller
---------------
+## The Controller
 
 ### `service()`
 
@@ -168,4 +166,3 @@ Else (`POST` case) set up the validator input from the request body and
 the `Content-Type` and (optionally) `Content-Location` headers. (Note:
 Servlet filters emulate straight `POST` in the HTML form submission
 case, so the servlet always treat the request as a straight `POST`.)
-
