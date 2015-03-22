@@ -128,7 +128,7 @@ indeterminate.
     failure.
 3.  Else the outcome is success.
 
-Note that `info` messages can be suppressed with by setting the input
+Note that `info` messages can be suppressed by setting the input
 parameter [[`level`|Service: Common parameters]] to `error`
 in which case success is equivalent to this format containing no lines.
 
