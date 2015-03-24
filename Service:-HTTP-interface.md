@@ -1,4 +1,5 @@
-The checker can be called as a Web service. Input and output modes can
+The checker exposes an HTTP interface that allows it to be called
+as a Web service. Input and output modes can
 be chosen completely orthogonally. Responses and requests can be
 optionally compressed (independently of each other).
 
