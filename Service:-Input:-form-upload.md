@@ -1,18 +1,16 @@
 To use [[the checker as a Web service|Service: HTTP interface]]
 by form-based file upload:
 
-* The client issues an HTTP request to an instance of the checker Web service
-  such as `https://validator.nu/` or `https://html5.validator.nu/` or
-  `http://validator.w3.org/nu/`.
-* The request uses the POST method with an `multipart/form-data`
-  entity body (`application/x-www-form-urlencoded` is not supported).
-* [[Common parameters|Service: Common parameters]] are encoded
-  as form fields
-* The document to check is included as the value of a file upload
+* Issue an HTTP request to an instance of the checker Web service
+  such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
+* For the request, use the POST method with a `multipart/form-data`
+  entity body (`application/x-www-form-urlencoded` is *not* supported).
+* Encode [[common parameters|Service: Common parameters]] as form fields.
+* Include the document to check as the value of a file-upload
   field called `file`.
-* **The `file` field must be the last field in the submission.**
+* **You must ensure that the `file` field is the last field in the submission.**
 
-Since the `Content-Type` supplied by browsers for the uploaded file is
+Since the `Content-Type` supplied by browsers for uploaded files is
 unreliable, the client-supplied `Content-Type` is overridden with a
 synthetic `Content-Type` if the filename is supplied *and* it has a
 well-known extension. The well-known extensions are `html`, `htm`,
@@ -20,4 +18,25 @@ well-known extension. The well-known extensions are `html`, `htm`,
 
 The parameter field values must decode as UTF-8.
 
+Note also that for form-upload requests to the checker
+**the document’s character encoding must be specified**:
+Either using the `charset` parameter or using a `meta` element in
+the document itself: `<meta charset=utf-8>`.
+
+### Examples
+
+The following are simple examples using the `curl` command.
+
+To check the UTF8-encoded file `FILE.html` and get the checker results in
+[[GNU error format|Output: GNU]]:
+```
+curl -F out=gnu -F charset=utf-8 -F file=@FILE.html \
+  http://validator.w3.org/nu/
+```
+To check the UTF8-encoded file `/Users/foo/FILE.html` and get the
+checker results as [[JSON|Output: JSON]]:
+```
+curl -F out=gnu -F charset=utf-8 -F file=@/Users/foo/FILE.html \
+  http://validator.w3.org/nu/
+```
 See also: [[Service: HTTP interface]]
