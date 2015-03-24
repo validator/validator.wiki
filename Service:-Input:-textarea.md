@@ -1,14 +1,13 @@
 To use [[the checker as a Web service|Service: HTTP interface]]
 by POSTing a text field:
 
-* The client issues an HTTP request either to an existing checker instance
+* Issue an HTTP request to an existing checker instance
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
-* The request uses the POST method with an `multipart/form-data` entity body
+* For the request, use the POST method with an `multipart/form-data` entity body
   (`application/x-www-form-urlencoded` is *not* supported).
-* [[Common parameters|Service: Common parameters]] are encoded as form
-  fields.
-* The document to check is included as the value of a form field called `content`.
-* **The `content` field must be the last field in the submission.**
+* Encode [[common parameters|Service: Common parameters]] as form fields.
+* Include the document to check as the value of a form field named `content`.
+* **You must ensure that the `content` field is the last field in the submission.**
 
 The request should set the `parser` parameter explicitly. `Content-Type`
 is synthetized by selecting `text/html` or `application/xml` depending
