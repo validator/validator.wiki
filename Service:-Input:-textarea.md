@@ -1,11 +1,10 @@
-Note this is **not the recommended way** to
-[[use the checker as a Web service|Service: HTTP interface]].
-
-Instead, you probably want to check documents by
+This is **not the recommended way** to
+[[use the checker as a Web service|Service: HTTP interface]]. Instead,
+you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
 However, if for some reason you want to emulate a browser form-based textarea
-submission, follow these requirements:  
+submission, you can do so by following these requirements:  
 
 * Issue an HTTP request to an existing checker instance
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
