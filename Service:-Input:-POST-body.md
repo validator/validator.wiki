@@ -16,20 +16,22 @@ supported.
 
 Percent-encoded octets in the query string must decode to UTF-8.
 
-## Example
+## Examples
 
 The following are simple examples using the `curl` command.
 
 To check the file `FILE.html` and get the checker results in
 [[GNU error format|Output: GNU]]:
 ```
-curl -H "Content-Type: text/html; charset=utf-8" --data-binary @FILE.html \
+curl -H "Content-Type: text/html; charset=utf-8" \
+    --data-binary @FILE.html \
     http://validator.w3.org/nu/?out=gnu
 ```
 To check the file `/Users/foo/FILE.html` and get the checker results as
 [[JSON|Output: JSON]]:
 ```
-curl -H "Content-Type: text/html; charset=utf-8" --data-binary @/Users/foo/FILE.html \
+curl -H "Content-Type: text/html; charset=utf-8" \
+    --data-binary @/Users/foo/FILE.html \
     http://validator.w3.org/nu/?out=json
 ```
 
