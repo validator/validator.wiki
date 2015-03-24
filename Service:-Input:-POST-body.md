@@ -1,17 +1,17 @@
-To use [[the checker as a Web service|Service: HTTP interface]]
-by POSTing an entity body:
-* The client issues an HTTP request with a URL for an existing checker
-  instance such as  `http://validator.w3.org/nu/` or `https://validator.nu/`
-  or `https://html5.validator.nu/`
-* The request uses the POST method.
-* The document to check is included as the entity body of the
-  request.
-* The `Content-Type` request header must be used to communicate the MIME
-  type of the entity body.
-* [[Common parameters|Service: Common parameters]] are encoded as query
-  string parameters.
+POSTing a document as the HTTP entity body of a request is the **recommended
+way** to use the checker [[Web-service interface|Service: HTTP interface]].
 
-Only `&` is supported as a query parameter separator. `;` is not
+To use this method to check a document:
+* Issue an HTTP request with a URL for an existing checker
+  instance such as  `http://validator.w3.org/nu/` or `https://validator.nu/`.
+* Use the POST method for the request.
+* Include the document to check as as the entity body of the request.
+* Include the `Content-Type` request header to communicate the MIME
+  type of the entity body; e.g., `Content-type: text/html; charset=utf-8`.
+* Encode [[common parameters|Service: Common parameters]] as query-string
+  parameters; that is, just as you would with a [[GET request|Service: Input: GET]].
+
+Only "`&`" is supported as a query-parameter separator. "`;`" is not
 supported.
 
 Percent-encoded octets in the query string must decode to UTF-8.
@@ -35,4 +35,4 @@ curl -H "Content-Type: text/html; charset=utf-8" \
     http://validator.w3.org/nu/?out=json
 ```
 
-See also: [[Web service interface|Service: HTTP interface]]
+See also: [[Service: HTTP interface]]
