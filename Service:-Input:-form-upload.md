@@ -7,7 +7,7 @@ by form-based file upload:
   entity body (`application/x-www-form-urlencoded` is *not* supported).
 * Encode [[common parameters|Service: Common parameters]] as form fields.
 * Include the document to check as the value of a file-upload
-  field called `file`.
+  field named `file`.
 * **You must ensure that the `file` field is the last field in the submission.**
 
 Since the `Content-Type` supplied by browsers for uploaded files is
