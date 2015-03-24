@@ -1,5 +1,11 @@
-To use [[the checker as a Web service|Service: HTTP interface]]
-by POSTing a text field:
+Note this is **not the recommended way** to
+[[use the checker as a Web service|Service: HTTP interface]].
+
+Instead, you probably want to check documents by
+[[POSTing them as the entity bodies of requests|Service: Input: POST body]].
+
+However, if for some reason you want to emulate a browser form-based textarea
+submission, follow these requirements:  
 
 * Issue an HTTP request to an existing checker instance
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
@@ -10,7 +16,7 @@ by POSTing a text field:
 * **You must ensure that the `content` field is the last field in the submission.**
 
 The request should set the `parser` parameter explicitly. `Content-Type`
-is synthetized by selecting `text/html` or `application/xml` depending
+is synthesized by selecting `text/html` or `application/xml` depending
 on the `parser` value and clamping the `charset` MIME type parameter to
 `utf-8`).
 
