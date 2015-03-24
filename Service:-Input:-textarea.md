@@ -17,4 +17,20 @@ on the `parser` value and clamping the `charset` MIME type parameter to
 
 All field values including the document source must decode as UTF-8.
 
-See also: [[Web service interface|Service: HTTP interface]]
+
+### Examples
+
+The following are simple examples using the `curl` command.
+
+To check the file `FILE.html` and get the checker results in
+[[GNU error format|Output: GNU]]:
+```
+curl -F out=gnu -F "content=<FILE.html" http://validator.w3.org/nu/
+```
+To check the file `/Users/foo/FILE.html` and get the checker results as
+[[JSON|Output: JSON]]:
+```
+curl -F out=json -F "content=</Users/foo.FILE.html" \
+  http://validator.w3.org/nu/
+```
+See also: [[Service: HTTP interface]]
