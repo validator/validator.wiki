@@ -1,5 +1,11 @@
-To use [[the checker as a Web service|Service: HTTP interface]]
-by form-based file upload:
+Note this is **not the recommended way** to
+[[use the checker as a Web service|Service: HTTP interface]].
+
+Instead, you probably want to check documents by
+[[POSTing them as the entity bodies of requests|Service: Input: POST body]].
+
+However, if for some reason you want to emulate a browser form-based file upload,
+follow these requirements:  
 
 * Issue an HTTP request to an instance of the checker Web service
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
@@ -19,8 +25,8 @@ well-known extension. The well-known extensions are `html`, `htm`,
 The parameter field values must decode as UTF-8.
 
 Note also that for form-upload requests to the checker
-**the document’s character encoding must be specified**:
-Either using the `charset` parameter or using a `meta` element in
+**the document’s character encoding must be specified**,
+either using the `charset` parameter or using a `meta` element in
 the document itself: `<meta charset=utf-8>`.
 
 ### Examples
