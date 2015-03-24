@@ -8,8 +8,8 @@ Service](https://about.validator.nu/#tos).)
 
 ## Input Modes
 
-For most Web service use cases, you should probably POST the document as
-the HTTP entity body.
+For most Web-service use cases, you probably want to
+[[POST the document as the HTTP entity body|Service: Input: POST body]] of the request.
 
 ### Implemented
 
@@ -17,8 +17,8 @@ the HTTP entity body.
   retrieves document by URL over HTTP or HTTPS.
 - [[POSTed as the HTTP entity body|Service: Input: POST body]];
   parameters in query string as with GET.
-- [[POSTed as a textarea value|Service: Input: textarea]].
-- [[POSTed as a form-based file upload|Service: Input: form upload]].
+- [[POSTed as a textarea value|Service: Input: textarea]]; parameters specified as form fields.
+- [[POSTed as a form-based file upload|Service: Input: form upload]]; parameters specified as form fields.
 
 ### Not Implemented
 
@@ -37,24 +37,17 @@ cannot represent some input strings faithfully.
 
 ### Implemented
 
--   HTML with microformat-style `class` annotations (default output;
-    should not be assumed to be forward-compatibly stable).
--   XHTML with microformat-style `class` annotations (append
-    `&out=xhtml` to URL; should not be assumed to be forward-compatibly
-    stable).
--   [[XML|Output: XML]] (append `&out=xml` to URL).
--   [[JSON|Output: JSON]] (append `&out=json` to URL).
--   [[GNU error format|Output: GNU]] (append `&out=gnu` to URL).
--   Human-readably plain text (append `&out=text` to URL; should not be
-    assumed to be forward-compatibly stable for machine parsing—use the
-    GNU format for that).
-
-### Not Implemented
-
--   Relaxed-compatible (lacks a spec)
--   Unicorn-compatible (hoping that Unicorn changes instead)
--   W3C Validator-compatible SOAP (legacy)
--   EARL (not implemented; domain modeling mismatch)
+* HTML with microformat-style `class` annotations (default output;
+  should not be assumed to be forward-compatibly stable).
+* XHTML with microformat-style `class` annotations (append
+  `&out=xhtml` to URL; should not be assumed to be forward-compatibly
+  stable).
+* [[XML|Output: XML]] (append `&out=xml` to URL).
+* [[JSON|Output: JSON]] (append `&out=json` to URL).
+* [[GNU error format|Output: GNU]] (append `&out=gnu` to URL).
+* Human-readable plain text (append `&out=text` to URL; should not be
+  assumed to be forward-compatibly stable for machine parsing—use the
+  GNU format for that).
 
 ## Compression
 
