@@ -1,5 +1,6 @@
-POSTing a document as the HTTP entity body of a request is the **recommended
-way** to use the checker [[Web-service interface|Service: HTTP interface]].
+This method—POSTing a document as the HTTP entity body of a request—is the
+**recommended way** to use the checker
+[[Web-service interface|Service: HTTP interface]].
 
 To use this method to check a document:
 * Issue an HTTP request with a URL for an existing checker
