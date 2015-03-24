@@ -15,7 +15,7 @@ heroku create my-vnu-instance
   ```bash
 heroku config:set JAVA_OPTS="-Xss1024k -XX:+UseCompressedOops" JAVA_TOOL_OPTIONS="-Xmx384m -Xss1024k" --app=my-vnu-instance
 ```
-4. Download the [latest WAR release of the checker](https://github.com/validator/validator/releases).
+4. Download the [latest WAR release of the checker](https://sideshowbarker.net/releases/war/vnu.war).
 5. Deploy it to Heroku:
 
   ```bash
