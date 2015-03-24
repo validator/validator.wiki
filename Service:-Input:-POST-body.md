@@ -16,7 +16,7 @@ supported.
 
 Percent-encoded octets in the query string must decode to UTF-8.
 
-## Examples
+### Examples
 
 The following are simple examples using the `curl` command.
 
