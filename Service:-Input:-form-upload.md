@@ -4,7 +4,7 @@ you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
 However, if for some reason you want to emulate a browser form-based file upload,
-follow these requirements:  
+you can do so by following these requirements:  
 
 * Issue an HTTP request to an instance of the checker Web service
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
