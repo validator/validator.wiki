@@ -1,7 +1,6 @@
 Note this is **not the recommended way** to
-[[use the checker as a Web service|Service: HTTP interface]].
-
-Instead, you probably want to check documents by
+[[use the checker as a Web service|Service: HTTP interface]]. Instead,
+you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
 However, if for some reason you want to emulate a browser form-based file upload,
