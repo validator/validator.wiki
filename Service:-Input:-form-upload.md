@@ -1,4 +1,4 @@
-Note this is **not the recommended way** to
+This is **not the recommended way** to
 [[use the checker as a Web service|Service: HTTP interface]]. Instead,
 you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
