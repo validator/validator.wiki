@@ -17,7 +17,6 @@ on the `parser` value and clamping the `charset` MIME type parameter to
 
 All field values including the document source must decode as UTF-8.
 
-
 ### Examples
 
 The following are simple examples using the `curl` command.
