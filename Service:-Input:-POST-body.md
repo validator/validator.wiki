@@ -35,8 +35,10 @@ curl -H "Content-Type: text/html; charset=utf-8" \
     http://validator.w3.org/nu/?out=json
 ```
 
-**This section covers a few examples how to deal with a local running instance of**
-**the VNU Validator, which runs on `http://localhost:8080/vnu` in Java with the Unirest Library.**
+***
+
+This section covers a few examples how to deal with a local running instance of**
+the VNU Validator, which runs on `http://localhost:8080/vnu` in Java with the Unirest Library.**
 
 To check the URL `http://www.example.com` and get the checker results as
 [[JSON|Output: JSON]]:
@@ -53,7 +55,15 @@ To check the URL `http://www.example.com` and get the checker results as
             .asString();
         response = uniResponse.getBody();
 
-
+To validate HTML by source and get the checker results as [[JSON|Output: JSON]]:
+        
+        String source = "your html here";
+        HttpResponse<String> uniResponse = Unirest.post("http://localhost:8080/vnu")
+            .header("Content-Type", "text/html; charset=UTF-8")
+            .queryString("out", "json")
+            .body(source)
+            .asString();
+        response = uniResponse.getBody();
 
 
 See also: [[Service: HTTP interface]]
