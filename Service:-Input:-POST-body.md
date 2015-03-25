@@ -41,17 +41,17 @@ the VNU Validator, which runs on `http://localhost:8080/vnu` in Java with the Un
 To check the URL `http://www.example.com` and get the checker results as
 [[JSON|Output: JSON]]:
 
-        `String response = null;`
-        `Map<String, Object> queryConf = new HashMap<String, Object>();`
-        `queryConf.put("doc", "http://www.amazon.de/");`
-        `queryConf.put("out", "json");`
+        String response = null;
+        Map<String, Object> queryConf = new HashMap<String, Object>();
+        queryConf.put("doc", "http://www.amazon.de/");
+        queryConf.put("out", "json");
 
-        `HttpResponse<String> uniResponse = Unirest.get("http://localhost:8080/vnu")`
-            `.header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")`
-            `.header("Content-Type", "text/html; charset=UTF-8")`
-            `.queryString(queryConf)`
-            `.asString();`
-        `response = uniResponse.getBody();`
+        HttpResponse<String> uniResponse = Unirest.get("http://localhost:8080/vnu")
+            .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")
+            .header("Content-Type", "text/html; charset=UTF-8")
+            .queryString(queryConf)
+            .asString();
+        response = uniResponse.getBody();
 
 
 
