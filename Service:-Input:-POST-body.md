@@ -59,6 +59,7 @@ To validate HTML by source and get the checker results as [[GNU|Output: GNU]]:
         
         String source = "your html here";
         HttpResponse<String> uniResponse = Unirest.post("http://localhost:8080/vnu")
+            .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")
             .header("Content-Type", "text/html; charset=UTF-8")
             .queryString("out", "gnu")
             .body(source)
