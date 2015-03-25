@@ -56,7 +56,8 @@ To check the URL `http://www.example.com` and get the checker results as
         response = uniResponse.getBody();
 
 To validate HTML by source and get the checker results as [[GNU|Output: GNU]]:
-        
+
+        String response = null;
         String source = "your html here";
         HttpResponse<String> uniResponse = Unirest.post("http://localhost:8080/vnu")
             .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")
