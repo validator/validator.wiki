@@ -45,7 +45,7 @@ To check the URL `http://www.example.com` and get the checker results as
 
         String response = null;
         Map<String, Object> queryConf = new HashMap<String, Object>();
-        queryConf.put("doc", "http://www.amazon.de/");
+        queryConf.put("doc", "http://www.example.com/");
         queryConf.put("out", "json");
 
         HttpResponse<String> uniResponse = Unirest.get("http://localhost:8080/vnu")
