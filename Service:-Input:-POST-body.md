@@ -38,7 +38,7 @@ curl -H "Content-Type: text/html; charset=utf-8" \
 ***
 
 This section covers a few examples how to deal with a local running instance of
-the VNU Validator, which runs on `http://localhost:8080/vnu` in Java with the Unirest Library.
+the validator, which runs on `http://localhost:8080/vnu` in Java with the [Unirest Library](https://github.com/Mashape/unirest-java).
 
 To check the URL `http://www.example.com` and get the checker results as
 [[JSON|Output: JSON]]:
