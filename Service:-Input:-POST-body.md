@@ -37,7 +37,7 @@ curl -H "Content-Type: text/html; charset=utf-8" \
 
 The following example shows how to use the
 [Unirest Library in Java](https://github.com/Mashape/unirest-java)
-to send a string from your Java code as a document to a local instance
+to send a string as a document to a local instance
 of the checker running at `http://localhost:8080/vnu` and get the
 checker results in [[GNU error format|Output: GNU]]
 
