@@ -41,14 +41,16 @@ to send the document at `http://www.example.com` to a local instance
 of the checker running at `http://localhost:8080/vnu` and get the
 checker results in [[GNU error format|Output: GNU]]
 
-        String response = null;
-        String source = "your html here";
-        HttpResponse<String> uniResponse = Unirest.post("http://localhost:8080/vnu")
-            .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")
-            .header("Content-Type", "text/html; charset=UTF-8")
-            .queryString("out", "gnu")
-            .body(source)
-            .asString();
-        response = uniResponse.getBody();
+```java
+String response = null;
+String source = "your html here";
+HttpResponse<String> uniResponse = Unirest.post("http://localhost:8080/vnu")
+    .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36")
+    .header("Content-Type", "text/html; charset=UTF-8")
+    .queryString("out", "gnu")
+    .body(source)
+    .asString();
+response = uniResponse.getBody();
+```
 
 See also: [[Service: HTTP interface]]
