@@ -25,7 +25,7 @@ well-known extension. The well-known extensions are `html`, `htm`,
 
 The parameter field values must decode as UTF-8.
 
-Note also that for form-upload requests to the checker
+Note also that for form-based file-upload requests to the checker
 **the document’s character encoding must be specified**,
 either using the `charset` parameter or using a `meta` element in
 the document itself: `<meta charset=utf-8>`.
