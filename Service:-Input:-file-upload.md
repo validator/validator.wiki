@@ -1,6 +1,6 @@
 This is **not the recommended way** to
 [[use the checker as a Web service|Service: HTTP interface]] unless you want
-the filename for the document to be included in each message. Otherwise,
+a simple filename for the document to be included in each message. Otherwise,
 you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
