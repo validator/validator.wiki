@@ -1,10 +1,12 @@
 This is **not the recommended way** to
-[[use the checker as a Web service|Service: HTTP interface]]. Instead,
+[[use the checker as a Web service|Service: HTTP interface]] unless you want
+the filename for the document to be included in each messages. Otherwise,
 you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
-However, if for some reason you want to emulate a browser form-based file upload,
-you can do so by following these requirements:  
+If you want to include the filename in each error message or want for some
+reason to emulate a browser form-based file upload, you can do so by following
+these requirements:  
 
 * Issue an HTTP request to an instance of the checker Web service
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
