@@ -5,8 +5,8 @@ you probably want to check documents by
 [[POSTing them as the entity bodies of requests|Service: Input: POST body]].
 
 If do you want to include a simple filename in each error message or want for
-some reason to emulate a browser form-based file upload, you can do so by
-following these requirements:  
+some other reason to emulate a browser form-based file upload, you can do so
+by following these requirements:  
 
 * Issue an HTTP request to an instance of the checker Web service
   such as `https://validator.nu/` or `http://validator.w3.org/nu/`.
