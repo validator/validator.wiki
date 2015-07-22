@@ -2,7 +2,7 @@ The checker accepts the following parameters regardless of input
 method. How these parameters are communicated depends on the input
 method.
 
-The `validator.nu` deployment of the checker has a generic facet at
+**Note:** The `validator.nu` deployment of the checker has a generic facet at
 `https://validator.nu/` and an (X)HTML5 facet at `https://html5.validator.nu/`.
 Some parameters apply only to the generic facet. All parameters listed
 here are optional.
