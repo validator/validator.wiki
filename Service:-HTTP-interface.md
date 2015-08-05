@@ -18,7 +18,7 @@ For most Web-service use cases, you probably want to
 - [[POSTed as the HTTP entity body|Service: Input: POST body]];
   parameters in query string as with GET.
 - [[POSTed as a textarea value|Service: Input: textarea]]; parameters specified as form fields.
-- [[POSTed as a form-based file upload|Service: Input: file uplaod]]; parameters specified as form fields.
+- [[POSTed as a form-based file upload|Service: Input: file upload]]; parameters specified as form fields.
 
 ### Not Implemented
 
