@@ -81,9 +81,33 @@ exemplary Python, though.)
 
 You can also hit the API using
 [CORS](https://developer.mozilla.org/en-US/docs/HTTP_access_control)
-over AJAX. [Basic example using
-jQuery](https://gist.github.com/gists/3902535).
+over AJAX. Basic example using jQuery:
+```js
+// easy way to get current pages HTML
+$.get('#', function(html) {
 
+    // emulate form post
+    var formData = new FormData();
+    formData.append('out', 'json');
+    formData.append('content', html);
+
+    // make ajax call
+    $.ajax({
+        url: "http://html5.validator.nu/",
+        data: formData,
+        dataType: "json",
+        type: "POST",
+        processData: false,
+        contentType: false,
+        success: function(data) {
+            console.log(data.messages); // data.messages is an array
+        },
+        error: function() {
+           console.warn(arguments);
+        }
+    });
+});
+```
 ## Sample Messages
 
 There are [documents for provoking different message types](http://hsivonen.com/test/moz/messages-types/).
