@@ -20,7 +20,7 @@ The values for these keys are described below.
 
 ### The `"messages"` *array*
 
-The this *array* is an ordered collection of zero or more message
+This *array* is an ordered collection of zero or more message
 *object*s.
 
 #### Message *object*s
