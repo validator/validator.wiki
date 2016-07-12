@@ -42,7 +42,7 @@ The root elements may contain zero or more messages elements (`info`,
 element, optionally followed by one `language` element.
 
 The root element may have an optional attribute `url`. The `url`
-attribute, if present, must containt the URI (not IRI) of the document
+attribute, if present, must contain the URI (not IRI) of the document
 being checked or the literal string “`data:…`” (the last character is
 U+2026) to signify that the message is associated with a data URI
 resource but the exact URI has been omitted. (If a client application

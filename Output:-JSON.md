@@ -132,21 +132,12 @@ which is falls.
 
 ### The `"url"` *string*
 
-The `"url"` *string*, if present, must containt the URI (not IRI) of the
+The `"url"` *string*, if present, must contain the URI (not IRI) of the
 document being checked or the literal string “`data:…`” (the last
 character is U+2026) to signify that the message is associated with a
 data URI resource but the exact URI has been omitted. (If a client
 application wishes to show IRIs to human users, it is up to the client
 application to convert the URI into an IRI.)
-
-#### The `"type"` *string*
-
-`"success"`, `"failure"` or `"indeterminate"` for valid, invalid or
-inability to finish, respectively.
-
-#### The `"message"` *string*
-
-A human-readable string describing the result.
 
 ### The `"source"` *object*
 
