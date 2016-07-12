@@ -13,8 +13,8 @@ the callback extension is used, in which case the media type is
 ## Root Object
 
 The root object is a JSON *object*. It has one mandatory key,
-`"messages"`, and three optional keys, `"url"`, `"source"` and
-`"parseTree"`.
+`"messages"`, and three optional keys, `"url"`, `"source"`, and
+`"language"`.
 
 The values for these keys are described below.
 
@@ -169,9 +169,12 @@ parameters.
 The `"encoding"` *string* represents the `charset` media type parameter
 of the input.
 
-### The `"parseTree"` *object*
+### The `"language"` *string*
 
-What to put here? [SDF](https://simon.html5.org/specs/sdf)?
+The `"language"` *string* represents the detected language of the checked
+document. Its value is a BCP 47 language tag. The absence of the
+`"language"` *string* indicates that the language of the checked document
+could not be determined with confidence.
 
 ## Example
 
@@ -204,9 +207,7 @@ What to put here? [SDF](https://simon.html5.org/specs/sdf)?
         "type"    : "text/html",
         "encoding": "UTF-8"
     },
-    "parseTree": {
-        "..."     : "..."
-    }
+    "language": "en"
 }
 ```
 

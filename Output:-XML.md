@@ -39,7 +39,7 @@ The format consists of an XML 1.0 document that has the element
 
 The root elements may contain zero or more messages elements (`info`,
 `error` and `non-document-error`), optionally followed by one `source`
-element, optionally followed by one `parse-tree` element.
+element, optionally followed by one `language` element.
 
 The root element may have an optional attribute `url`. The `url`
 attribute, if present, must containt the URI (not IRI) of the document
@@ -192,25 +192,12 @@ The element has two optional attributes: `type` and `encoding`. The
 parameters. The `encoding` attribute represents the `charset` media type
 parameter.
 
-### The `parse-tree` Element
+### The `language` Element
 
-The `parse-tree` element contains the information items of the parsed
-infoset that are the children of the document information item
-(recursively) encoded as follows:
-
-Comment information items are not represented. Processing instruction
-information items are represented as element `pi` with the target in
-attribute `target` and data in content. Elements are represented as
-elements and attributes as attributes, but each namespace <var>ns</var>
-is substituted with a namespace
-`http://n.validator.nu/?ns=<var>escaped</var>`, where <var>escaped</var>
-is the URI (percent) escaped representation of the UTF-8 representation
-of <var>ns</var>.
-
--   The content of this element should probably be in
-    [SDF](http://simon.html5.org/specs/sdf) instead as suggested by
-    zcorpan. [hsivonen](User:Hsivonen "wikilink") 14:59, 11 September
-    2007 (UTC)
+The `"language"` element represents the detected language of the checked
+document. Its value is a BCP 47 language tag. The absence of the
+`"language"` element indicates that the language of the checked document
+could not be determined with confidence.
 
 ## Processing Model
 
