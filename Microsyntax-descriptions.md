@@ -98,12 +98,19 @@ or three or digits • the <b>time-zone information</b> must be either “`Z`”
 `+<i>hh</i>:<i>mm</i>` or the form `-<i>hh</i>:<i>mm</i>` • Examples:
 `1996-01-01T12:05:25-02:00`, `1996-01-01T12:05:25Z`
 
-### email
+### email-address
 
-An e-mail address must match the `addr-spec` production defined in [RFC 2822 section
-3.4.1](https://tools.ietf.org/html/rfc2822#section-3.4.1) excluding the `CFWS` production
-everywhere and excluding the `FWS` production everywhere except in the `quoted-string`
-production.
+A [valid e-mail
+address](https://html.spec.whatwg.org/multipage/forms.html#valid-e-mail-address) matching
+the following regular expression:
+```
+^[a-zA-Z0-9.!#$%&'*+\/=?^_\`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$
+```
+
+### email-address-list
+
+A set of comma-separated tokens, where each token is itself a valid [e-mail
+address](#email-address).
 
 ### float
 
