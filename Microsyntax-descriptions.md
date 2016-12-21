@@ -262,10 +262,6 @@ Any string that is not the empty string.
 
 ...
 
-### ratio
-
-(progress content)
-
 ### rectangle
 
 ...
