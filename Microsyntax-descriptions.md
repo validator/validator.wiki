@@ -10,9 +10,9 @@ Please keep descriptions short: one paragraph in length.
 ### a-rel
 
 A whitespace-separated list of link types, with no duplicate keywords in the list. Each link
-type must be listed as allowed on `&lt;a&gt;` and `&lt;area&gt;` in the [HTML
+type must be listed as allowed on `<a>` and `<area>` in the [HTML
 specification](https://html.spec.whatwg.org/multipage/semantics.html#linkTypes), or must be
-listed as allowed on `&lt;a&gt;` and `&lt;area&gt;` on the [Microformats
+listed as allowed on `<a>` and `<area>` on the [Microformats
 wiki](http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions).
 <strong>You can register link types on the [Microformats
 wiki](http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions)
@@ -35,7 +35,7 @@ underscore (`_`) or a string that case-insensitively matches one of: `_blank`, `
 
 ### cdo-cdc-pair
 
-Any text content that does not contain the character sequence "`&lt;!--`" without a later
+Any text content that does not contain the character sequence "`<!--`" without a later
 occurrence of the character sequence "`-->`".
 
 ### charset
@@ -47,7 +47,7 @@ Standard](https://encoding.spec.whatwg.org/). Example: `utf-8`
 
 A circle is specified as three comma-separated (no spaces allowed) integers the last one of
 which is non-negative. An integer consists of one or more digits (`0`–`9`), optionally
-preceded by a hyphen (`-`).  Examples of circles: `5,5,10` and `-5,0,20`
+preceded by a hyphen (`-`). Examples of circles: `5,5,10` and `-5,0,20`
 
 ### content-security-policy
 
@@ -59,7 +59,7 @@ Policy](https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Using_Content_
 A [valid custom element
 name](https://html.spec.whatwg.org/multipage/scripting.html#valid-custom-element-name).
 Must contain a hyphen, must (after parsing) begin with a lowercase ASCII letter, and must
-(after parsing) not contain any uppercase ASCII letters.  (Remember that HTML parsers
+(after parsing) not contain any uppercase ASCII letters. (Remember that HTML parsers
 lowercase element names but don’t lowercase attribute values.)
 
 ### date
@@ -71,7 +71,7 @@ A date in the form `<i>YYYY</i>-<i>MM</i>-<i>DD</i>`. Example: `2002-09-29`.
 An ISO 8601 date and time in the UTC time zone, i.e.
 `<i>YYYY</i>-<i>MM</i>-<i>DD</i>T<i>hh</i>:<i>mm</i>` optionally followed by `:<i>ss</i>`
 for the seconds, optionally followed by `.` and one, two, or three digits for the fraction
-of a second, and finally followed by `Z`.  Examples: `1996-01-01T12:05Z`,
+of a second, and finally followed by `Z`. Examples: `1996-01-01T12:05Z`,
 `1996-01-01T12:05:25.6Z`.
 
 ### datetime-local
@@ -98,6 +98,7 @@ or three or digits • the <b>time-zone information</b> must be either “`Z`”
 A [valid e-mail
 address](https://html.spec.whatwg.org/multipage/forms.html#valid-e-mail-address) matching
 the following regular expression:
+
 ```
 ^[a-zA-Z0-9.!#$%&'*+\/=?^_\`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$
 ```
@@ -111,8 +112,8 @@ address](#email-address).
 
 First, optionally, `-` (U+002D). Then, a series of one or more characters in the range
 `0`…`9`. Then, optionally, a single `.` (U+002E) followed by a series of one or more
-characters in the range `0`…`9`.  Then, optionally, either `e` or `E`, optionally followed
-by `-` (U+002D) or `+` (U+002B), followed by a series of one or more characters in the range
+characters in the range `0`…`9`. Then, optionally, either `e` or `E`, optionally followed by
+`-` (U+002D) or `+` (U+002B), followed by a series of one or more characters in the range
 `0`…`9`. For example, `-42.42E+42` is valid but `.5` or `+2` are not.
 
 ### float-non-negative
@@ -175,17 +176,16 @@ hash.
 
 ### iri
 
-An absolute URL. For example: `<nowiki>http://</nowiki>example.org/hello`, but not `/hello`.
-Spaces should be escaped as `%20`.
+An absolute URL. For example: `http://example.org/hello`, but not `/hello`.  Spaces should
+be escaped as `%20`.
 
 ### iri-ref
 
-Any URL. For example: `/hello`, `#canvas`, or `<nowiki>http://</nowiki>example.org/`.
-Characters should be represented in [NFC](http://www.macchiato.com/unicode/nfc-faq) and
-spaces should be escaped as `%20`. Common non-alphanumeric characters other than `! $ & ' ()
-* +  - . / : ; = ? @ _ ~` generally must be
-     [percent-encoded](https://en.wikipedia.org/wiki/Percent-encoding). For example, the
-     pipe character (`|`) must be encoded as `%7C`.
+Any URL. For example: `/hello`, `#canvas`, or `http://example.org/`. Characters should be
+represented in [NFC](http://www.macchiato.com/unicode/nfc-faq) and spaces should be escaped
+as `%20`. Common non-alphanumeric characters other than `* ! $ & ' () ~ + - . / : ; = ? @ _`
+generally must be [percent-encoded](https://en.wikipedia.org/wiki/Percent-encoding). For
+example, the pipe character (`|`) must be encoded as `%7C`.
 
 ### iri-ref-http-or-https
 
@@ -195,7 +195,7 @@ Any [URL](#iri-ref) whose scheme is `http` or `https`.
 
 An [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag consists of hyphen-separated
 ASCII-alphanumeric subtags. There is a primary tag identifying a natural language by its
-shortest ISO 639 language code (e.g.  `en` for English) and zero or more additional subtags
+shortest ISO 639 language code (e.g. `en` for English) and zero or more additional subtags
 adding precision. The most common additional subtag type is a region subtag which most
 commonly is a two-letter ISO 3166 country code (e.g. `GB` for the United Kingdom). IANA
 maintains a [registry of permissible
@@ -203,9 +203,9 @@ subtags](https://www.iana.org/assignments/language-subtag-registry).
 
 ### link-rel
 
-A whitespace-separated list of link types listed as allowed on `&lt;link&gt;` in the [HTML
+A whitespace-separated list of link types listed as allowed on `<link>` in the [HTML
 specification](https://html.spec.whatwg.org/multipage/semantics.html#linkTypes) or listed as
-an allowed on `&lt;link&gt;` on the [Microformats
+an allowed on `<link>` on the [Microformats
 wiki](http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions) without
 duplicate keywords in the list. <strong>You can register link types on the [Microformats
 wiki](http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions)
@@ -240,7 +240,7 @@ is, typically, a required *type*, followed by a "`/`" character, followed by a r
 
 ### month
 
-An ISO 8601 date with year and month, i.e. `<i>YYYY</i>-<i>MM</i>`.  Example: `2007-11`.
+An ISO 8601 date with year and month, i.e. `<i>YYYY</i>-<i>MM</i>`. Example: `2007-11`.
 
 ### non-empty-string
 
@@ -266,10 +266,10 @@ An unordered set of unique space-separated keywords; the allowed keywords are `a
 
 ### script
 
-Any text content that does not contain the character sequence "`&lt;!--`" without a later
+Any text content that does not contain the character sequence "`<!--`" without a later
 occurrence of the character sequence "`-->`" and that does not contain any occurrence of the
-string "`&lt;/script`" followed by a space character, "`>`", or "`/`". For further details,
-see [Restrictions for contents of script
+string "`</script`" followed by a space character, "`>`", or "`/`". For further details, see
+[Restrictions for contents of script
 elements](https://html.spec.whatwg.org/multipage/scripting.html#restrictions-for-contents-of-script-elements).
 
 ### script-documentation
@@ -300,8 +300,8 @@ A list of zero or more path-data expressions, where each expression consists of 
 command followed by numbers that serve as arguments for the command (in most cases, pairs of
 coordinates). Commas and/or whitespace must be used to separate the arguments for a command
 from one another—but <strong>commas must not be used to separate commands</strong>, though
-whitespace can optionally be used to do so.  Examples: "`M 100 100 L 300 100 L 200 300 z`"
-or "`M100,100L300,100,200,300z`". For more information, see the [section on path data in the
+whitespace can optionally be used to do so. Examples: "`M 100 100 L 300 100 L 200 300 z`" or
+"`M100,100L300,100,200,300z`". For more information, see the [section on path data in the
 SVG 1.1 specification](http://www.w3.org/TR/SVG11/paths.html#PathData).
 
 ### time
