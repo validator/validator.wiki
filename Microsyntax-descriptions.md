@@ -64,22 +64,21 @@ lowercase element names but don’t lowercase attribute values.)
 
 ### date
 
-A date in the form `<i>YYYY</i>-<i>MM</i>-<i>DD</i>`. Example: `2002-09-29`.
+A date in the form “*YYYY*`-`*MM*`-`*DD*”. Example: `2002-09-29`.
 
 ### datetime
 
-An ISO 8601 date and time in the UTC time zone, i.e.
-`<i>YYYY</i>-<i>MM</i>-<i>DD</i>T<i>hh</i>:<i>mm</i>` optionally followed by `:<i>ss</i>`
-for the seconds, optionally followed by `.` and one, two, or three digits for the fraction
-of a second, and finally followed by `Z`. Examples: `1996-01-01T12:05Z`,
-`1996-01-01T12:05:25.6Z`.
+An ISO 8601 date and time in the UTC time zone; i.e., “*YYYY*`-`*MM*`-`*DD*`T`*hh*`:`*mm*”
+optionally followed by “`:`*ss*” for the seconds, optionally followed by “`.`” and one, two,
+or three digits for the fraction of a second, and finally followed by “`Z`”. Examples:
+`1996-01-01T12:05Z`, `1996-01-01T12:05:25.6Z`.
 
 ### datetime-local
 
-An ISO 8601 date and time with no time zone information, i.e.
-`<i>YYYY</i>-<i>MM</i>-<i>DD</i>T<i>hh</i>:<i>mm</i>` optionally followed by `:<i>ss</i>`
-for the seconds, optionally followed by `.` and one or more digits for the fraction of a
-second. Examples: `1996-01-01T12:05`, `1996-01-01T12:05:25.6`.
+An ISO 8601 date and time with no time zone information; i.e.,
+“*YYYY*`-`*MM*`-`*DD*`T`*hh*`:`*mm*” optionally followed by “`:`*ss*” for the seconds,
+optionally followed by `.` and one or more digits for the fraction of a second. Examples:
+`1996-01-01T12:05`, `1996-01-01T12:05:25.6`.
 
 ### datetime-tz
 
@@ -87,11 +86,10 @@ A [global date and time
 string](https://html.spec.whatwg.org/multipage/infrastructure.html#valid-global-date-and-time-string);
 that is, a <b>date</b>, followed by a “`T`” or a single space, followed by a <b>time</b>,
 followed by <b>time-zone information</b>, where: the <b>date</b> must be in the form
-`<i>YYYY</i>-<i>MM</i>-<i>DD</i>` • the <b>time</b> must begin in the form
-`<i>hh</i>:<i>mm</i>`, followed by `:<i>ss</i>`, optionally followed by “`.`” and one, two,
-or three or digits • the <b>time-zone information</b> must be either “`Z`” or in the form
-`+<i>hh</i>:<i>mm</i>` or the form `-<i>hh</i>:<i>mm</i>` • Examples:
-`1996-01-01T12:05:25-02:00`, `1996-01-01T12:05:25Z`
+“*YYYY*`-`*MM*`-`*DD*” • the <b>time</b> must begin in the form “*hh*`:`*mm*”, followed by
+“`:`*ss*”, optionally followed by “`.`” and one, two, or three or digits • the <b>time-zone
+information</b> must be either “`Z`” or in the form “`+`*hh*`:`*mm*” or the form
+“`-`*hh*`:`*mm*” • Examples: `1996-01-01T12:05:25-02:00`, `1996-01-01T12:05:25Z`
 
 ### email-address
 
@@ -240,7 +238,7 @@ is, typically, a required *type*, followed by a "`/`" character, followed by a r
 
 ### month
 
-An ISO 8601 date with year and month, i.e. `<i>YYYY</i>-<i>MM</i>`. Example: `2007-11`.
+An ISO 8601 date with year and month; i.e., “*YYYY*`-`*MM*”. Example: `2007-11`.
 
 ### non-empty-string
 
@@ -275,7 +273,7 @@ elements](https://html.spec.whatwg.org/multipage/scripting.html#restrictions-for
 ### script-documentation
 
 Zero or more *code comments*, each of which is either a single-line comment starting with
-"`//`" or a multi-line comment starting with "`/*`" and ending with "`*/`". The content must
+"`//`" or a multi-line comment starting with "`/*" and ending with "*/`". The content must
 also meet the constraints of the [script](#script) microsyntax. For further details, see
 [Inline documentation for external
 scripts](https://html.spec.whatwg.org/multipage/scripting.html#inline-documentation-for-external-scripts).
