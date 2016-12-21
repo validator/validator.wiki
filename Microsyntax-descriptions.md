@@ -43,11 +43,6 @@ occurrence of the character sequence "`-->`".
 An preferred encoding name according to the [Encoding
 Standard](https://encoding.spec.whatwg.org/). Example: `utf-8`
 
-### charset-list
-
-A whitespace-separated list of preferred encoding names according to the [Encoding
-Standard](https://encoding.spec.whatwg.org/). Example: `utf-8 windows-1252`
-
 ### circle
 
 A circle is specified as three comma-separated (no spaces allowed) integers the last one of
