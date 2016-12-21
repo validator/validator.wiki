@@ -227,14 +227,6 @@ The string `text/html;`, optionally followed by whitespace, followed by `charset
 by a preferred encoding name according to the [Encoding
 Standard](https://encoding.spec.whatwg.org/). Example: `text/html; charset=utf-8`
 
-### meta-name
-
-A metadata name listed in the [HTML
-specification](https://html.spec.whatwg.org/multipage/semantics.html#standard-metadata-names)
-or listed in the [WHATWG wiki](https://wiki.whatwg.org/wiki/MetaExtensions).  <strong>You
-can register metadata names on the [WHATWG
-wiki](https://wiki.whatwg.org/wiki/MetaExtensions) yourself.</strong>
-
 ### mime-type
 
 A [media-type as defined in RFC 2616](https://tools.ietf.org/html/rfc2616#section-3.7); that
