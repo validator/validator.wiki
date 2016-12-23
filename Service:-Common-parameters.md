@@ -39,6 +39,14 @@ the XML parser and the validation layer. The filtered elements
 participate in ID uniqueness checking. The filter doesn’t apply to HTML
 parser.
 
+### `checkerrorpages`
+
+The only supported value is `yes`, which means that the checker will
+retrieve a document and check it even if the response from the server
+is a 404 or other non-200 status. Otherwise the checker will not
+retrieve the document but will instead emit a message indicating the
+document was not retrieved, along with the HTTP status code.
+
 ## Parameters for the generic facet only
 
 ### `schema`
