@@ -238,6 +238,6 @@ indeterminate.
 ## Callback
 
 The format described here may
-[[optionally be wrapped in a JavaScript function call|Service: Common parameters]].
+[[optionally be wrapped in a JavaScript function call|Service » Common params]].
 
-See also: [[Web Service Interface|Service: HTTP interface]]
+See also: [[Web Service Interface|Service » HTTP interface]]
