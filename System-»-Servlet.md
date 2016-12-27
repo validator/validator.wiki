@@ -1,8 +1,8 @@
 ## The `Main` Class
 The checker has its own `main()` method in a class called
-`nu.validator.servlet.Main`. This makes makes debugging and isolated
+`nu.validator.servlet.Main`. This makes  debugging and isolated
 deployment an order of magnitude easier than doing XML situps to make
-application server load the right bits.
+the application server load the right bits.
 
 The `main()` method does the following thing:
 
