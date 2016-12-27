@@ -9,16 +9,16 @@ Service](https://about.validator.nu/#tos).)
 ## Input Modes
 
 For most Web-service use cases, you probably want to
-[[POST the document as the HTTP entity body|Service: Input: POST body]] of the request.
+[[POST the document as the HTTP entity body|Service » Input » POST body]] of the request.
 
 ### Implemented
 
-- [[URL as a GET parameter|Service: Input: GET]]; service
+- [[URL as a GET parameter|Service » Input » GET]]; service
   retrieves document by URL over HTTP or HTTPS.
-- [[POSTed as the HTTP entity body|Service: Input: POST body]];
+- [[POSTed as the HTTP entity body|Service » Input » POST body]];
   parameters in query string as with GET.
-- [[POSTed as a textarea value|Service: Input: textarea]]; parameters specified as form fields.
-- [[POSTed as a form-based file upload|Service: Input: file upload]]; parameters specified as form fields.
+- [[POSTed as a textarea value|Service » Input » textarea]]; parameters specified as form fields.
+- [[POSTed as a form-based file upload|Service » Input » file upload]]; parameters specified as form fields.
 
 ### Not Implemented
 
@@ -28,7 +28,7 @@ For most Web-service use cases, you probably want to
 ## Output Modes
 
 When using the checker as a Web service back end, the
-[[XML|Output: XML]] and [[JSON|Output: JSON]] output
+[[XML|Output » XML]] and [[JSON|Output » JSON]] output
 formats are recommended for forward compatibility. The available JSON
 tooling probably makes consuming JSON easier. The XML format contains
 XHTML elaborations that are not available in JSON. Both formats are
@@ -42,9 +42,9 @@ cannot represent some input strings faithfully.
 * XHTML with microformat-style `class` annotations (append
   `&out=xhtml` to URL; should not be assumed to be forward-compatibly
   stable).
-* [[XML|Output: XML]] (append `&out=xml` to URL).
-* [[JSON|Output: JSON]] (append `&out=json` to URL).
-* [[GNU error format|Output: GNU]] (append `&out=gnu` to URL).
+* [[XML|Output » XML]] (append `&out=xml` to URL).
+* [[JSON|Output » JSON]] (append `&out=json` to URL).
+* [[GNU error format|Output » GNU]] (append `&out=gnu` to URL).
 * Human-readable plain text (append `&out=text` to URL; should not be
   assumed to be forward-compatibly stable for machine parsing—use the
   GNU format for that).
