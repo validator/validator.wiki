@@ -3,7 +3,7 @@ the checker.
 
 ## The Servlet
 
-The [[servlet|Service: System backend: Servlet]] has entry points for `GET`,
+The [[servlet|System » Servlet]] has entry points for `GET`,
 `POST`, `OPTIONS` and `TRACE`. The super class implements HEAD by
 calling the `GET` entry point.
 
