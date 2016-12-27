@@ -15,9 +15,9 @@ Value     | Format
 --------- | ------
 *none*    | HTML
 `xhtml`   | XHTML
-`xml`     | [[XML|Output: XML]]
-`json`    | [[JSON|Output: JSON]]
-`gnu`     | [[GNU error format|Output: GNU]]
+`xml`     | [[XML|Output » XML]]
+`json`    | [[JSON|Output » JSON]]
+`gnu`     | [[GNU error format|Output » GNU]]
 `text`    | Human-readable text (not for machine parsing)
 
 ### `showsource`
@@ -95,4 +95,4 @@ JavaScript callback function to which the JSON object is given as an
 argument. This parameter only applies with `out=json`. The value must
 not be a JavaScript reserved word.
 
-See also: [[Web Service Interface|Service: HTTP interface]]
+See also: [[Web Service Interface|Service » HTTP interface]]
