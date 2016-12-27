@@ -27,7 +27,7 @@ facet, the HTML5 facet and the parsetree facet and does URI dispatching
 and decides which controller class to instantiate.
 
 Servlets are by default required to be re-entrant, so for programming
-convenience the servlet instantiates controller object whose lifetime is
+convenience the servlet instantiates a controller object whose lifetime is
 limited to one HTTP request.
 
 ## The Filters
