@@ -1,11 +1,11 @@
-To use [[the checker as a Web service|Service: HTTP interface]]
+To use [[the checker as a Web service|Service » HTTP interface]]
 via GET:
 
 * Issue an HTTP request with a URL for an existing checker instance
   such as `http://validator.w3.org/nu/` or `https://validator.nu/`.
 * Use the GET method for the request.
 * Include the URL of the document as a query-string parameter named "`doc`".
-* Encode [[other parameters|Service: Common parameters]] as query-string
+* Encode [[other parameters|Service » Common params]] as query-string
   parameters.
 
 Only "`&`" is supported as a query parameter separator. "`;`" is not
@@ -19,7 +19,7 @@ The following example shows how to use the
 [Unirest Library in Java](https://github.com/Mashape/unirest-java)
 to send the document at `http://www.example.com` to a local instance
 of the checker running at `http://localhost:8080/vnu` and get the
-checker results as [[JSON|Output: JSON]]:
+checker results as [[JSON|Output » JSON]]:
 
 ```java
 String response = null;
@@ -35,4 +35,4 @@ HttpResponse<String> uniResponse = Unirest.get("http://localhost:8080/vnu")
 response = uniResponse.getBody();
 ```
 
-See also: [[Service: HTTP interface]]
+See also: [[Service » HTTP interface]]
