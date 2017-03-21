@@ -1,4 +1,4 @@
-<!-- -*- mode: text; fill-column: 100 -*- vim: set textwidth=92 : -->
+<!-- -*- fill-column: 92 -*- vim: set textwidth=92 : -->
 
 The purpose of this page is to enable collaborative creation of brief advisory text for each
 HTML microsyntax so that when the content of an attribute value or the text content of an
