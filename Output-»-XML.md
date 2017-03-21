@@ -265,7 +265,7 @@ process has to finish before the HTTP headers can be written.
 For these reasons, I am not particularly keen on reusing the output
 formats of the W3C Validator unless it turns out that there are
 significant [network
-benefits](http://en.wikipedia.org/wiki/Network_effect) to be reaped from
+benefits](https://en.wikipedia.org/wiki/Network_effect) to be reaped from
 plugging into an existing network of client software. It seems to me
 that there isn’t a significant network of existing client software.
 
