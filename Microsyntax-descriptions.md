@@ -49,6 +49,13 @@ A circle is specified as three comma-separated (no spaces allowed) integers the 
 which is non-negative. An integer consists of one or more digits (`0`–`9`), optionally
 preceded by a hyphen (`-`). Examples of circles: `5,5,10` and `-5,0,20`
 
+### color
+
+A [CSS color](https://drafts.csswg.org/css-color/#typedef-color); for example,
+`lightseagreen`, `#b0e0e6`, `rgb(255,0,51)`, `hsl(120, 60%,70%)`, `rgba(255,0,0,0.7)`,
+`hsla(240,100%,50%, 0.4)`, `hwb(120deg, 44%, 50%)`, `device-cmyk(0 81% 81% 30%)`,
+`gray(50%)`, `color(blue blend(lime 50%))`,
+
 ### content-security-policy
 
 A valid [Content Security
