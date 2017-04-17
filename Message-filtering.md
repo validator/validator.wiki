@@ -1,6 +1,6 @@
 <!-- -*- fill-column: 92 -*- vim: set textwidth=92 : -->
 
-This checker provides various mechanisms to filter out (drop/ignore/suppress)
+The HTML checker provides various mechanisms to filter out (drop/ignore/suppress)
 errors/warnings you don’t care about/don’t want to see/don’t consider to be a problem:
 
 * [Filtering messages with the command-line checker]
