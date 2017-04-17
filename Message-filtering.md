@@ -11,7 +11,7 @@ errors/warnings you don’t care about/don’t want to see/don’t consider to b
   * [Using the `filterurl` query param]
   * [Using the `filterpattern` query param]
 
-* [Filtering messages for your own checker service]
+* [Filtering messages globally for your own checker service]
   * [Using the `resources/message-filters.txt` file]
   * [Using the `--filter-file` option to the build script]
   * [Using the `nu.validator.servlet.filterfile` Java system property]
@@ -64,11 +64,11 @@ pattern. Any error message or warning message that matches the pattern is filter
       --data-binary @FILE.html \
       "https://checker.html5.org/?out=json&filterpattern=.*Unicode%20Normalization.*
 
-## Filtering messages for your own checker service
+## Filtering messages globally for your own checker service
 
 When running your own instance of the checker, use the `resources/message-filters.txt` file
 or the `--filter-file` option to the build script or the `nu.validator.servlet.filterfile`
-Java system property to filter out messages.
+Java system property to globally filter out messages.
 
 ### Using the `resources/message-filters.txt` file
 
@@ -76,7 +76,7 @@ To filter out (drop/ignore/suppress) errors/warnings you don’t care about/don�
 see/don’t consider a problem, use the `resources/message-filters.txt` file. Each line of the
 file contains either a regular expression or starts with `#` to indicate the line is a
 comment. Any error message or warning message that matches a regular expression in the file
-is filtered out (dropped/suppressed).
+is filtered out (dropped/suppressed) globally for all requests made by all users of the service.
 
 ### Using the `--filter-file` option to the build script
 
@@ -111,7 +111,7 @@ pathname to override the default `resources/message-filter.txt` location.
 [Using the `filterpattern` query param]:
 #using-the-filterpattern-query-param
 
-[Filtering messages for your own checker service]:
+[Filtering messages globally for your own checker service]:
 #filtering-messages-for-your-own-checker-service
 
 [Using the `resources/message-filters.txt` file]:
