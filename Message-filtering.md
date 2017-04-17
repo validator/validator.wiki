@@ -3,23 +3,23 @@
 This checker provides various mechanisms to filter out (drop/ignore/suppress)
 errors/warnings you don’t care about/don’t want to see/don’t consider to be a problem:
 
-* [Filtering messages when using the vnu.jar command-line checker]
+* [Filtering messages with the command-line checker]
   * [Using the `--filterfile` option]
   * [Using the `--filterpattern` option]
 
-* [Filtering messages per request in the network API and Web-based service]
+* [Filtering messages in the network API and Web checker]
   * [Using the `filterurl` query param]
   * [Using the `filterpattern` query param]
 
-* [Filtering message globally for your own instance of the checker service]
+* [Filtering messages for your own checker service]
   * [Using the `resources/message-filters.txt` file]
   * [Using the `--filter-file` option to the build script]
   * [Using the `nu.validator.servlet.filterfile` Java system property]
 
-## Filtering messages when using the vnu.jar command-line checker
+## Filtering messages with the command-line checker
 
 Use the `--filterfile` and `--filterpattern` options to filter out messages emitted by the
-command-line checker.
+vnu.jar command-line checker.
 
 ### Using the `--filterfile` option
 
@@ -93,8 +93,8 @@ pathname to override the default `resources/message-filter.txt` location.
     java -Dnu.validator.servlet.filterfile=/usr/local/validator/message-filters.txt \
       -cp ~/vnu.jar nu.validator.servlet.Main 8888
 
-[Filtering messages when using the vnu.jar command-line checker]:
-#filtering-messages-when-using-the-vnujar-command-line-checker
+[Filtering messages with the command-line checker]:
+#filtering-messages-with-the-command-line-checker
 
 [Using the `--filterfile` option]:
 #using-the---filterfile-option
@@ -102,8 +102,8 @@ pathname to override the default `resources/message-filter.txt` location.
 [Using the `--filterpattern` option]:
 #using-the---filterpattern-option
 
-[Filtering messages per request in the network API and Web-based service]:
-#filtering-messages-per-request-in-the-network-api-and-web-based-service
+[Filtering messages in the network API and Web checker]:
+#filtering-messages-in-the-network-api-and-web-checker
 
 [Using the `filterurl` query param]:
 #using-the-filterurl-query-param
@@ -111,8 +111,8 @@ pathname to override the default `resources/message-filter.txt` location.
 [Using the `filterpattern` query param]:
 #using-the-filterpattern-query-param
 
-[Filtering message globally for your own instance of the checker service]:
-#filtering-message-globally-for-your-own-instance-of-the-checker-service
+[Filtering messages for your own checker service]:
+#filtering-messages-for-your-own-checker-service
 
 [Using the `resources/message-filters.txt` file]:
 #using-the-resourcesmessage-filterstxt-file
