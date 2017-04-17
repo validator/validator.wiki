@@ -18,8 +18,8 @@ errors/warnings you don’t care about/don’t want to see/don’t consider to b
 
 ## Filtering messages with the command-line checker
 
-Use the `--filterfile` and `--filterpattern` options to filter out messages emitted by the
-vnu.jar command-line checker.
+Use the `--filterfile` and `--filterpattern` options to filter out error messages and
+warning messages emitted by the vnu.jar command-line checker.
 
 ### Using the `--filterfile` option
 
@@ -40,8 +40,8 @@ error message or warning message that matches the pattern is filtered out
 
 ## Filtering messages in the network API and Web checker
 
-Use the `filterurl` and `filterpattern` query parameters to filter out messages per-request
-when using the checker network API or the Web-base checker UI.
+Use the `filterurl` and `filterpattern` query parameters to filter out error messages and
+warning messages per-request when using the checker network API or the Web-base checker UI.
 
 ### Using the `filterurl` query param
 
@@ -68,7 +68,7 @@ pattern. Any error message or warning message that matches the pattern is filter
 
 When running your own instance of the checker, use the `resources/message-filters.txt` file
 or the `--filter-file` option to the build script or the `nu.validator.servlet.filterfile`
-Java system property to globally filter out messages.
+Java system property to globally filter out particular error messages and warning messages.
 
 ### Using the `resources/message-filters.txt` file
 
