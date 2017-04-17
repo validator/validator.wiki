@@ -38,7 +38,7 @@ error message or warning message that matches the pattern is filtered out
 
     java -jar ~/vnu.jar --filterpattern=".*Unicode Normalization.*" FILE.html
 
-## Filtering messages per request in the network API and Web-based service
+## Filtering messages in the network API and Web checker
 
 Use the `filterurl` and `filterpattern` query parameters to filter out messages per-request
 when using the checker network API or the Web-base checker UI.
@@ -64,7 +64,7 @@ pattern. Any error message or warning message that matches the pattern is filter
       --data-binary @FILE.html \
       "https://checker.html5.org/?out=json&filterpattern=.*Unicode%20Normalization.*
 
-## Filtering message globally for your own instance of the checker service
+## Filtering messages globally for your own checker service
 
 When running your own instance of the checker, use the `resources/message-filters.txt` file
 or the `--filter-file` option to the build script or the `nu.validator.servlet.filterfile`
