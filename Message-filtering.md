@@ -52,7 +52,7 @@ file is filtered out (dropped/suppressed).
 
     curl -s -H 'Content-Type: text/html; charset=utf-8' \
       --data-binary @FILE.html \
-      "https://checker.html5.org/?out=json&filterurl=https://example.com/message-filters.txt
+      "https://checker.html5.org/?out=json&filterurl=https://example.com/filters.txt
 
 ### Using the `filterpattern` query param
 
