@@ -112,7 +112,7 @@ pathname to override the default `resources/message-filter.txt` location.
 #using-the-filterpattern-query-param
 
 [Filtering messages globally for your own checker service]:
-#filtering-messages-for-your-own-checker-service
+#filtering-messages-globally-for-your-own-checker-service
 
 [Using the `resources/message-filters.txt` file]:
 #using-the-resourcesmessage-filterstxt-file
