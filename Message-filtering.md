@@ -64,7 +64,7 @@ pattern. Any error message or warning message that matches the pattern is filter
       --data-binary @FILE.html \
       "https://checker.html5.org/?out=json&filterpattern=.*Unicode%20Normalization.*
 
-## Filtering messages globally for your own checker service
+## Filtering messages for your own checker service
 
 When running your own instance of the checker, use the `resources/message-filters.txt` file
 or the `--filter-file` option to the build script or the `nu.validator.servlet.filterfile`
