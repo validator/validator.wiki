@@ -66,10 +66,10 @@ MIME type.
 Value       | Meaning
 ----------- | -------
 *none*      | Choice of HTML or XML parser is based on `Content-Type`.
-`xml`       | XML parser, will not load external entities
-`xmldtd`    | XML parser, will load external entities
 `html`      | HTML parser.
 `html5`     | HTML parser. (The `html5` value is just an alias for `html`.)
+`xml`       | XML parser, will not load external entities.
+`xmldtd`    | XML parser, will load external entities.
 
 ## Format-specific parameters
 
