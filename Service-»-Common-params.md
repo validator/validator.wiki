@@ -69,7 +69,7 @@ Value       | Meaning
 `xml`       | XML parser, will not load external entities
 `xmldtd`    | XML parser, will load external entities
 `html`      | HTML parser.
-`html5`     | HTML parser (The `html5` value is just an alias for `html`.)
+`html5`     | HTML parser. (The `html5` value is just an alias for `html`.)
 
 ## Format-specific parameters
 
