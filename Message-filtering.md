@@ -32,11 +32,16 @@ is filtered out (dropped/suppressed).
 
 ### Using the `--filterpattern` option
 
-Use the `--filterpattern` command-line option to specify a regular-expression pattern. Any
-error message or warning message that matches the pattern is filtered out
-(dropped/suppressed).
+Use the `--filterpattern` command-line option to specify a regular expression. Any error
+message or warning message that matches the expression is filtered out (dropped/suppressed).
 
-    java -jar ~/vnu.jar --filterpattern=".*Unicode Normalization.*" FILE.html
+As with all other vnu.jar command-line checker options, this option may only be specified
+once. So to filter multiple error messages or warning messages, you must provide a single
+regular expression that will match all the messages. The typical way to do that for regular
+expressions is to OR multiple patterns together using the "`|`" character.
+
+    java -jar ~/vnu.jar \
+      --filterpattern=".*Unicode Normalization.*|.*appears to be written in.*" FILE.html
 
 ## Filtering messages in the network API and Web checker
 
