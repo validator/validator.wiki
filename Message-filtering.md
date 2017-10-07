@@ -33,7 +33,7 @@ is filtered out (dropped/suppressed).
 ### Using the `--filterpattern` option
 
 Use the `--filterpattern` command-line option to specify a regular expression. Any error
-message or warning message that matches the expression is filtered out (dropped/suppressed).
+message or warning message matching the expression is filtered out (dropped/suppressed).
 
 As with all other vnu.jar command-line checker options, this option may only be specified
 once. So to filter multiple error messages or warning messages, you must provide a single
