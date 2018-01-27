@@ -14,10 +14,11 @@ submission, you can do so by following these requirements:
 * Include the document to check as the value of a form field named `content`.
 * **You must ensure that the `content` field is the last field in the submission.**
 
-The request should set the `parser` parameter explicitly. `Content-Type`
-is synthesized by selecting `text/html` or `application/xml` depending
-on the `parser` value and clamping the `charset` MIME type parameter to
-`utf-8`).
+The request should explicitly set either the `parser` parameter or the `css`
+parameter. `Content-Type` is synthesized by selecting `text/css` if the
+value of the `css` parameter is `yes`, and otherwise selecting `text/html` or
+`application/xml` depending on the `parser` value. For all cases, the `charset`
+MIME type parameter is clamped to `utf-8`.
 
 All field values including the document source must decode as UTF-8.
 
