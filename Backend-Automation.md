@@ -20,11 +20,11 @@ The regression suite runs nightly on the [ca-api-tests](https://sourceAPIlabs.io
 This suite's focus is on each api which platform team is supporting.The tests are packaged under the relevant **service API names** and contain scenarios which cover negative tests amongst other checks.
 The reports are published as artifacts and can be downloaded in HTML format from the job page in gitlab. Also, the reports are integrated to **Slack channel** named **#ci_platforms_tests**.
  
-**Service Test Runs:**
+## **Service Test Runs:**
 
 Each smoke and regression tests are tagged based on **service-tags** (ex: for chat service, the tag is GOCORE_CHAT), and are part of the pipeline in gitlab and triggered on every push to master for individual service. For every run, reports are published as artifacts and can be downloaded in HTML format from the job page in gitlab. Also the reports are integrated to **Slack channel** named **#ci_platforms_tests**.
  
-## **Services Automated:**
+**Services Automated:**
 
 [Authentication Service](https://docs.google.com/document/d/1g26ZQHGp-0WrLrHgZ_iY-AYyGjUV804RCOFhSBWOQ0c/edit)
  
