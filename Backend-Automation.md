@@ -56,11 +56,11 @@ Conversation Service
 
 Driver History Service 
 
-## **FeatureSign upmated:**
+## **Features automated:**
 
 Login
 
-Signup
+Sign up
 
 Facebook Connect
 
