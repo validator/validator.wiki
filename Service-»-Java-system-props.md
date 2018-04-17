@@ -1,11 +1,11 @@
 The checker reads these Java system properties (set with the `-D` JVM
 command line switch).
 
-####`nu.validator.servlet.log4j-properties`
+#### `nu.validator.servlet.log4j-properties`
 Path to log4j config when the `nu.validator.servlet.Main` is used for
 bootstrapping.
 
-####`nu.validator.servlet.presetconfpath`
+#### `nu.validator.servlet.presetconfpath`
 Path to schema preset configuration file (`presets.txt`).
 
 #### `nu.validator.servlet.cachepathprefix`
