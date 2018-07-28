@@ -11,14 +11,12 @@ here are optional.
 
 ### `out`
 
-Value     | Format
---------- | ------
-*none*    | HTML
-`xhtml`   | XHTML
-`xml`     | [[XML|Output » XML]]
-`json`    | [[JSON|Output » JSON]]
-`gnu`     | [[GNU error format|Output » GNU]]
-`text`    | Human-readable text (not for machine parsing)
+* *none*: HTML
+* `xhtml`: XHTML
+* `xml`: [[XML|Output » XML]]
+* `json`: [[JSON|Output » JSON]]
+* `gnu`: [[GNU error format|Output » GNU]]
+* `text`: Human-readable text (not for machine parsing)
 
 ### `showsource`
 
