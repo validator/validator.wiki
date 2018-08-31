@@ -43,7 +43,7 @@ curl -F out=gnu -F charset=utf-8 -F file=@FILE.html \
 To check the UTF8-encoded file `/Users/foo/FILE.html` and get the
 checker results as [[JSON|Output » JSON]]:
 ```
-curl -F out=gnu -F charset=utf-8 -F file=@/Users/foo/FILE.html \
+curl -F out=json -F charset=utf-8 -F file=@/Users/foo/FILE.html \
   http://validator.w3.org/nu/
 ```
 See also: [[Service » HTTP interface]]
