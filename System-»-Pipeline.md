@@ -36,8 +36,8 @@ corresponding to the generated result document.
 
 All (schema-based and non-schema-based) validators have to implement
 `com.thaiopensource.validate.Validator`. Non-schema-based checkers
-inherit from `org.whattf.checker.Checker` and are wrapped in
-`org.whattf.checker.jing.CheckerValidator` to implement the required
+inherit from `nu.validator.checker.Checker` and are wrapped in
+`nu.validator.checker.jing.CheckerValidator` to implement the required
 interface.
 
 When more than one schema is specified, the corresponding validators are
