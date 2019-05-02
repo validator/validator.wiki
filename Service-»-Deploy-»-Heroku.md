@@ -25,7 +25,8 @@ The checker can be deployed to Heroku like this:
        --app=my-vnu-instance
    ```
 
-4. Download the [latest WAR release of the checker]().
+4. Download the [latest WAR release of the
+   checker](https://github.com/validator/validator/releases/tag/war):
 
    ```curl
    curl -O -L https://github.com/validator/validator/releases/download/war/vnu.war
