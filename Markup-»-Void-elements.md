@@ -71,7 +71,7 @@ And that’s why the HTML standard states that trailing slashes should be used o
 
 This section provides how-to info on configuring particular tools to not add trailing slashes to void elements.
 
-- [Prettier](https://prettier.io/) is hardcoded to add trailing slashes to all void-element start tags, and provides no option for users who want the choice of not having trailing slashes in void elements — though there is a [highly-upvoted issue](https://github.com/prettier/prettier/issues/5246) that’s been open since 2018 asking for such an option.
+- [Prettier](https://prettier.io/) is hardcoded to add trailing slashes to all void-element start tags, and provides no option for users who want the choice of not having trailing slashes in void elements — though there is a [highly-upvoted issue](https://github.com/prettier/prettier/issues/5246) that’s been open since 2018 asking for such an option. There is a [community-maintained plugin](https://github.com/awmottaz/prettier-plugin-void-html) to not use trailing slashes in void elements.
 
 - [VS Code](https://code.visualstudio.com/), with the Prettier plugin installed, adds trailing slashes to all void elements. But [you can prevent that](https://stackoverflow.com/questions/50261161/how-do-i-stop-prettier-from-formatting-html-files/56061737#56061737) — by adding the following to your `settings.json` file:
 
