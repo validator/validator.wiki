@@ -44,7 +44,7 @@ schemas, bugs in the validator and IO errors. (Note that when a schema
 has parse errors, they are first reported as `error`s and then a
 catch-all `non-document-error` is also emitted.)
 
-##### The `"subtype"` *string*
+##### The `"subType"` *string*
 
 The permissible value with `"type":"info"` is `"warning"`, which means
 that the message seeks to warn about the user of a formally conforming
